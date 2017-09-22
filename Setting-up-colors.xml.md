@@ -1,6 +1,6 @@
 You can modify the dashboard’s colors in the `colors.xml` file, which you will find under `app/src/main/res/values/colors.xml`. Here is the part that you'll need to modify:
 
-```kotlin
+```xml
 <resources>
     <!-- Color for Notifications -->
     <color name="notification_color">@color/light_theme_accent</color>
