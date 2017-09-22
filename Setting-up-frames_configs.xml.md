@@ -1,4 +1,8 @@
-You will find this file in `app/src/main/res/values/frames_configs.xml`. There are quite a lot of options here, and each section has a comment explaining what you should edit. Here is what the main part of the file looks like:
+You will find this file in `app/src/main/res/values/frames_configs.xml`.
+
+There are quite a lot of options here, and each section has a comment explaining what you should edit. 
+
+Here is what the main part of the file looks like:
 
 
 ```xml
