@@ -2,7 +2,7 @@ You will find the `AndroidManifest.xml` file under `app/src/main`. Here are the 
 
 ## Package Name
 
-```kotlin
+```xml
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
           xmlns:tools="http://schemas.android.com/tools"
           package="jahirfiquitiva.apps.frames.sample">
@@ -11,7 +11,7 @@ In `AndroidManifest.xml`, find the lines shown above. In the last line of this b
 
 ## Firebase Service (Optional)
 
-```kotlin
+```xml
 <!-- FirebaseService -->
         <!-- TODO: Remove comment marks to enable
         <service
