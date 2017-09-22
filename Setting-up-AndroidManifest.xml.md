@@ -9,6 +9,14 @@ You will find the `AndroidManifest.xml` file under `app/src/main`. Here are the 
 ````
 In `AndroidManifest.xml`, find the lines shown above. In the last line of this block, replace `jahirfiquitiva.apps.frames.sample` with your app's package name. This is crucial for everything to function properly.
 
+## Enabling donations
+In `AndroidManifest.xml` you can find these lines:
+```xml
+<!-- Permission required for donations -->
+<uses-permission android:name="com.android.vending.BILLING"/>
+```
+Be sure they are enabled if you plan on enabling donations to you. Otherwise, you are free to remove them.
+
 ## Firebase Service (Optional)
 
 ```xml
