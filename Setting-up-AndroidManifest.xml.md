@@ -12,21 +12,21 @@ In `AndroidManifest.xml`, find the lines shown above. In the last line of this b
 ## Firebase Service (Optional)
 
 ```xml
-<!-- FirebaseService -->
-        <!-- TODO: Remove comment marks to enable
-        <service
-                android:name=".FirebaseService"
-                tools:ignore="ExportedService">
-            <intent-filter>
-                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
-            </intent-filter>
-        </service>
-        <meta-data
-                android:name="com.google.firebase.messaging.default_notification_icon"
-                android:resource="@drawable/ic_notifications"/>
-        <meta-data
-                android:name="com.google.firebase.messaging.default_notification_color"
-                android:resource="@color/notification_color"/>
-        -->
+	<!-- FirebaseService -->
+	<!-- TODO: Remove comment marks to enable
+	<service
+			android:name=".FirebaseService"
+			tools:ignore="ExportedService">
+		<intent-filter>
+			<action android:name="com.google.firebase.MESSAGING_EVENT"/>
+		</intent-filter>
+	</service>
+	<meta-data
+			android:name="com.google.firebase.messaging.default_notification_icon"
+			android:resource="@drawable/ic_notifications"/>
+	<meta-data
+			android:name="com.google.firebase.messaging.default_notification_color"
+			android:resource="@color/notification_color"/>
+	-->
 ````
 If you are planning to enable Firebase notifications in your app, you'll need to remove the comment marks from this section of the code. You'll know that you've done it right once the block turns from greyed out to normal colour.
