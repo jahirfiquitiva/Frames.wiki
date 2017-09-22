@@ -28,9 +28,15 @@ You can modify the dashboard’s colors in the `colors.xml` file, which you will
 </resources>
 ````
 
-The file is divided into four sections - the notification accent colour, the Muzei accent colour, the light theme colours and the dark theme colours. You can modify each value by replacing the text between the “>” and “<” signs with a hexadecimal colour code. The colours' names are pretty self-explanatory, so you should be able to figure out which parts of the dashboard particular values correspond to. To avoid copying the same colour into many fields, you can connect certain values, like the notification accent colour, to different values, like the light theme accent colour, like so:
+The file is divided into four sections - the notification accent color, the Muzei accent color, the light theme colors and the dark theme colors.
 
-```kotlin
+You can modify each value by replacing the text between the “>” and “<” signs with a hexadecimal color code.
+
+The colors' names are pretty self-explanatory, so you should be able to figure out which parts of the dashboard particular values correspond to.
+
+To avoid copying the same color into many fields, you can connect certain values, like the notification accent color, to different values, like the light theme accent color, like so:
+
+```xml
 <color name="notification_color">@color/light_theme_accent</color>
 ````
 
