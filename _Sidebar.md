@@ -1,0 +1,16 @@
+# [Support development 😄 ](https://www.jahirfiquitiva.me/support)
+
+# Setup process
+
+This list represents the step-to-step process to setup Frames. It's organized so it's easier to follow. (Although you can do it in the order you want.)
+
+1. [First steps](https://github.com/jahirfiquitiva/Frames2/wiki/Importing-The-Project)
+2. [Setting `build.gradle` up](https://github.com/jahirfiquitiva/Frames2/wiki/Setting-up-your-project----build.gradle)
+3. [Setting `AndroidManifest.xml` up](https://github.com/jahirfiquitiva/Frames2/wiki/Setting-up-AndroidManifest.xml)
+4. [Setting `MainActivity.kt` up](https://github.com/jahirfiquitiva/Frames2/wiki/Setting-up-your-project----MainActivity.kt)
+5. [Setting `strings.xml` up](https://github.com/jahirfiquitiva/Frames2/wiki/Setting-up-strings.xml)
+6. [Setting `frames_configs.xml` up](https://github.com/jahirfiquitiva/Frames2/wiki/Setting-up-frames_configs.xml)
+7. [Setting up Credits](https://github.com/jahirfiquitiva/Frames2/wiki/Setting-up-your-project----credits_configs.xml)
+8. [Setting up the JSON file](https://github.com/jahirfiquitiva/Frames2/wiki/Setting-up-your-json-file)
+
+9. Publish your app! 😃 
