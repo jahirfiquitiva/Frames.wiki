@@ -1,4 +1,4 @@
-You can modify the dashboard’s colors in the `colors.xml` file, which you will find under `res/values/colors.xml`. Here is the part that you'll need to modify:
+You can modify the dashboard’s colors in the `colors.xml` file, which you will find under `app/src/main/res/values/colors.xml`. Here is the part that you'll need to modify:
 
 ```kotlin
 <resources>
