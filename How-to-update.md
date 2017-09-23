@@ -7,7 +7,7 @@ To do it, go to the `build.gradle` file inside `app` folder.
 Then look for these lines:
 ```gradle
 compile('me.jahirfiquitiva:Frames:{latest version}@aar') {
-	transitive = true
+    transitive = true
 }
 ```
 
