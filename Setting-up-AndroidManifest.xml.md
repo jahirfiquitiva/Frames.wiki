@@ -42,3 +42,6 @@ If you are planning to enable Firebase notifications in your app, you'll need to
 **Don't forget to get your very own and unique `google-services.json` from [Firebase](https://firebase.google.com/). Replace it in `app` folder. Otherwise Firebase won't work.**
 
 **Warning**: Additional `build.gradle` files setup is required. Just open the `build.gradle` in root project folder, and also the one under `app` folder. There you will find useful comments to finish Firebase setup.
+
+**Advice:**
+Use `new_walls` key when sending Firebase notifications for new wallpapers as it will be translated ;)
