@@ -53,10 +53,10 @@ Frames allows you to use other keywords for common tags:
 
 ### Migrating from another dashboard
 
-Frames allows you to use the same format as your former dashboard. You just have to enable it in `app/src/main/res/values/frames_configs.xml` using the `use_old_json_format` bool. [More info here](https://github.com/jahirfiquitiva/Frames2/wiki/Setting-up-frames_configs.xml)
+Frames allows you to use the same format as your former dashboard. You just have to enable it in `app/src/main/res/values/frames_configs.xml` using the `use_old_json_format` bool. [More info here](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-frames_configs.xml)
 
 ### Finishing setup
 
-When you have your JSON file ready. Upload it somewhere on the Internet and get its *raw* link. Then add it to [`strings.xml`](https://github.com/jahirfiquitiva/Frames2/wiki/Setting-up-strings.xml)
+When you have your JSON file ready. Upload it somewhere on the Internet and get its *raw* link. Then add it to [`strings.xml`](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-strings.xml)
 
 And that's it! 😄 

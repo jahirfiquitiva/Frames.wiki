@@ -38,7 +38,7 @@ class MainActivity:FramesActivity() {
 override var donationsEnabled = true
 ```
 If you plan to provide in-app purchases, keep this function unchanged, otherwise set it to `false`.
-If it is set to `true`, be sure that you [enable the required permission](https://github.com/jahirfiquitiva/Frames2/wiki/Setting-up-AndroidManifest.xml#enabling-donations) in `AndroidManifest.xml`
+If it is set to `true`, be sure that you [enable the required permission](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-AndroidManifest.xml#enabling-donations) in `AndroidManifest.xml`
 
 ```kotlin
 override fun amazonInstallsEnabled():Boolean = false
