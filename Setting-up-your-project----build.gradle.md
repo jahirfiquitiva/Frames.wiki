@@ -4,7 +4,7 @@ All we care about is `applicationId` which is inside this group:
 ````kotlin
 
     defaultConfig {
-        applicationId  'jahirfiquitiva.apps.Frames.sample'
+        applicationId  'jahirfiquitiva.apps.frames.sample'
         minSdkVersion project.ext.minSdk
         targetSdkVersion project.ext.targetSdk
         versionCode project.ext.versionCode
@@ -14,4 +14,4 @@ All we care about is `applicationId` which is inside this group:
 
 ````
 
-You need to change `applicationId` in this file in order to change your app's package name. To do this, simply change `'jahirfiquitiva.apps.Frames.sample'` to your own package name eg. `'your.package.name'`
+You need to change `applicationId` in this file in order to change your app's package name. To do this, simply change `'jahirfiquitiva.apps.frames.sample'` to your own package name eg. `'your.package.name'`
