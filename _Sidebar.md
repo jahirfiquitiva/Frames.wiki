@@ -16,3 +16,4 @@ This list represents the step-to-step process to setup Frames. It's organized so
 10. [Setting up Muzei support](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-Muzei-support)
 
 11. Publish your app! 😃 
+12. [Update to latest version](https://github.com/jahirfiquitiva/Frames/wiki/How-to-update)
