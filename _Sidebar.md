@@ -13,5 +13,6 @@ This list represents the step-to-step process to setup Frames. It's organized so
 7. [Setting `frames_configs.xml` up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-frames_configs.xml)
 8. [Setting up Credits](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-project----credits_configs.xml)
 9. [Setting up the JSON file](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-json-file)
+10. [Setting up Muzei support](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-Muzei-support)
 
-10. Publish your app! 😃 
+11. Publish your app! 😃 
