@@ -4,7 +4,7 @@
 
 1. Set up your application in [Firebase](https://firebase.google.com/)
 2. Download the provided `google-services.json`. Replace it in `app` folder.
-3. Enable the required libraries in `build.gradle` files. Remember there are 2: one in the root project folder and one inside `app` folder.
+3. Enable the required libraries in `build.gradle` files. **Remember there are 2**: one in the root project folder and one inside `app` folder.
 Find these lines and remove them: `// TODO: Remove comment marks if you plan on implementing Firebase Notifications` as well as the comment marks: `//`
 4. Sync gradle and rebuild your project.
 5. Open the `FirebaseService.kt` file inside `app/src/main/kotlin/your/package/name/` folder.
