@@ -17,5 +17,9 @@
 |       xxhdpi      |           144x144          |
 |      xxxhdpi      |           192x192          |
 
+
+## Other icons
+
 [**Add rounded icon**](https://developer.android.com/about/versions/nougat/android-7.1.html#circular-icons)
+
 [**Add adaptive icons**](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive.html)
