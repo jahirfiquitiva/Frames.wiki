@@ -5,10 +5,10 @@
 1. Set up your application in [Firebase](https://firebase.google.com/)
 2. Download the provided `google-services.json`. Replace it in `app` folder.
 3. Enable the required libraries in `build.gradle` files. Remember there are 2: one in the root project folder and one inside `app` folder.
-Find these lines and remove them: `// TODO: Remove comment marks if you plan on implementing Firebase Notifications` as well as the comment marks `//`
+Find these lines and remove them: `// TODO: Remove comment marks if you plan on implementing Firebase Notifications` as well as the comment marks: `//`
 4. Sync gradle and rebuild your project.
 5. Open the `FirebaseService.kt` file inside `app/src/main/kotlin/your/package/name/` folder.
-6. Again, check for the lines with `TODO: Remove comment marks to enable`, remove them and also the comment marks.
+6. Again, check for the lines with `TODO: Remove comment marks to enable`, remove them and also the comment marks (`//`, `/*` and `*/`)
 
 At the end, the content below the package line must look like this:
 ```kotlin
@@ -55,7 +55,7 @@ class FirebaseService:FirebaseMessagingService() {
 -->
 ```
 
-Again, you will need to remove the comment marks from this section of the code. You'll know that you've done it right once the block turns from greyed out to normal color.
+Again, you will need to remove the comment marks (`<!-- -->`) from this section of the code. You'll know that you've done it right once the block turns from greyed out to normal color.
 
 You will also need to remove the comment marks in `/app/src/main/kotlin/your/package/name/FirebaseService.kt`. Find a couple `TODO`s there for guidance.
 
