@@ -40,6 +40,8 @@ override var donationsEnabled = true
 If you plan to provide in-app purchases, keep this function unchanged, otherwise set it to `false`.
 If it is set to `true`, be sure that you [enable the required permission](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-AndroidManifest.xml#enabling-donations) in `AndroidManifest.xml`
 
+Also, if you want to enable donations, you must add your license key too, otherwise they won't work.
+
 ```kotlin
 override fun amazonInstallsEnabled():Boolean = false
 ```
