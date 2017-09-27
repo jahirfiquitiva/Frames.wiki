@@ -16,3 +16,5 @@ In `AndroidManifest.xml` you can find these lines:
 <uses-permission android:name="com.android.vending.BILLING"/>
 ```
 Be sure they are enabled if you plan on enabling donations to you. Otherwise, you are free to remove them.
+
+Additionally, if you plan on enabling donations. You must also add a license key, even if you don't enable license check, as that key works for both license check and in-app purchases (donations).
