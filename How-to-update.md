@@ -31,3 +31,8 @@ If you don't want to use collections for your wallpapers, you must let the app k
     -->
     <bool name="show_collections_tab">true</bool>
 ```
+Otherwise you can just ignore this.
+
+Additionally, Firebase lib has been updated to version `11.4.2`, Kotlin plugin to version `1.1.51` and build tools to version `26.0.2`.
+
+Check these changes in `build.gradle` file in root folder, and also in `app/firebase.gradle` file.
