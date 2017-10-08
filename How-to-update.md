@@ -12,3 +12,17 @@ compile('me.jahirfiquitiva:Frames:{latest version}@aar') {
 ```
 
 Replace `{latest version}` with the last version code from [![JitPack](https://jitpack.io/v/jahirfiquitiva/Frames.svg)](https://jitpack.io/#jahirfiquitiva/Frames)
+
+
+### Release Notes:
+Whenever a new release is available **and** it requires extra changes for your setup, this is the section where they will be mentioned.
+
+#### v 2.0.8:
+If you don't want to use collections for your wallpapers, you must let the app know it by configuring this `bool` in `app/src/main/res/values/frames_configs.xml` file:
+```xml
+    <!--    Show collections tab?
+    -       If you have collections in your JSON, set this to true
+    -       Otherwise, set it to false (is the price you pay for not doing so :P )
+    -->
+    <bool name="show_collections_tab">true</bool>
+```
