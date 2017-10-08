@@ -14,6 +14,8 @@ compile('me.jahirfiquitiva:Frames:{latest version}@aar') {
 Replace `{latest version}` with the last version code from [![JitPack](https://jitpack.io/v/jahirfiquitiva/Frames.svg)](https://jitpack.io/#jahirfiquitiva/Frames)
 
 Continue reading just in case bigger changes are required ;)
+
+
 ------
 
 
