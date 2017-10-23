@@ -69,3 +69,7 @@ To change the notifications icon, you must create a [`VectorDrawable`](https://d
 The name is important. Otherwise it won't work.
 
 To achieve that, you can create you icon as svg, and then convert it to `VectorDrawable` using [this tool](https://inloop.github.io/svg2android/).
+
+Once you have the xml file ready, just go to this folder: `app/src/main/res` create a folder with name `drawable` and put the xml file there. (Folder name is important too).
+
+A project rebuild might be required after doing this change.
