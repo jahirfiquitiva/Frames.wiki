@@ -62,3 +62,10 @@ You will also need to remove the comment marks in `/app/src/main/kotlin/your/pac
 
 ### Advice 
 Use `new_walls` key when sending Firebase notifications for new wallpapers as it will be translated ;)
+
+### Change notifications icon.
+To change the notifications icon, you must create a [`VectorDrawable`](https://developer.android.com/guide/topics/graphics/vector-drawable-resources.html) and name it `ic_notifications.xml`
+
+The name is important. Otherwise it won't work.
+
+To achieve that, you can create you icon as svg, and then convert it to `VectorDrawable` using [this tool](https://inloop.github.io/svg2android/).
