@@ -22,6 +22,13 @@ Continue reading just in case bigger changes are required ;)
 ### Release Notes:
 Whenever a new release is available **and** it requires extra changes for your setup, this is the section where they will be mentioned.
 
+#### v 2.1.0:
+Update Android Studio to 3.0.0
+And these files have been modified, so please update them:
+- `dependencies.gradle`
+- `app/build.gradle`
+- `gradle/wrapper/gradle-wrapper.properties`
+
 #### v 2.0.9:
 The `build.gradle` files have been modified to improve their readability.
 There's a new file: `dependencies.gradle`
