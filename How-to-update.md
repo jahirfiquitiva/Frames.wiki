@@ -22,6 +22,9 @@ Continue reading just in case bigger changes are required ;)
 ### Release Notes:
 Whenever a new release is available **and** it requires extra changes for your setup, this is the section where they will be mentioned.
 
+#### v 2.1.3:
+Check what I did in [this commit](https://github.com/jahirfiquitiva/Frames/commit/39fb76d977719ce21ecd54e5f8085dc28a45e91a) 😅 
+
 #### v 2.1.2:
 Basically do what I did in [this commit](https://github.com/jahirfiquitiva/Frames/commit/d0f65dda07ebb60d45cf05f21d570a1dbd3a8e2e) 😅 
 
