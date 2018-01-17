@@ -22,8 +22,10 @@ Continue reading just in case bigger changes are required ;)
 ### Release Notes:
 Whenever a new release is available **and** it requires extra changes for your setup, this is the section where they will be mentioned.
 
-#### v 2.1.4:
-1. A new `collection` view style was added:
+#### v 2.1.5:
+1. Many things in the project changed, but it's all for good. Please kindly [check my last commit](https://github.com/jahirfiquitiva/Frames/commit/5ce5639f176dffc7b31d9102a6d21ed2632f9c0e) and apply these changes to your project :)
+
+2. A new `collection` view style was added:
 
 <p align="center">
 <img src="https://github.com/jahirfiquitiva/Frames/raw/images/15.png" height="300"/>
@@ -36,7 +38,7 @@ Whenever a new release is available **and** it requires extra changes for your s
         <bool name="enable_filled_collection_preview">false</bool>
 ```
 
-2. Firebase is *not* used for notifications anymore. Start using OneSignal which is easier to setup. [Tutorial available in wiki.](https://github.com/jahirfiquitiva/Frames/wiki/Enabling-notifications)
+3. Firebase is *not* used for notifications anymore. Start using OneSignal which is easier to setup. [Tutorial available in wiki.](https://github.com/jahirfiquitiva/Frames/wiki/Enabling-notifications)
 
 #### v 2.1.3:
 Check what I did in [this commit](https://github.com/jahirfiquitiva/Frames/commit/39fb76d977719ce21ecd54e5f8085dc28a45e91a) 😅 
