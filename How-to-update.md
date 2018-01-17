@@ -22,6 +22,17 @@ Continue reading just in case bigger changes are required ;)
 ### Release Notes:
 Whenever a new release is available **and** it requires extra changes for your setup, this is the section where they will be mentioned.
 
+#### v 2.1.4:
+1. A new `collection` view style was added:
+
+Enable it using this value in `frames_configs.xml`:
+```xml
+    <!--    Choose whether you want filled collection preview by default -->
+    <bool name="enable_filled_collection_preview">false</bool>
+```
+
+2. Firebase is not used for notifications anymore. Start using OneSignal which is easier to setup. [Tutorial available in wiki.](https://github.com/jahirfiquitiva/Frames/wiki/Enabling-notifications)
+
 #### v 2.1.3:
 Check what I did in [this commit](https://github.com/jahirfiquitiva/Frames/commit/39fb76d977719ce21ecd54e5f8085dc28a45e91a) 😅 
 
