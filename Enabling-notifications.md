@@ -5,7 +5,7 @@
 2. Generate the required API keys following [this tutorial](https://documentation.onesignal.com/docs/generate-a-google-server-api-key).
 3. Open this file: `app/build.gradle`
 4. Just so you know, the comment marks are these: `/*` and `*/` and `//`
-5. Do *NOT* sync gradle until you reach step 8. This is important.
+5. Do **NOT** sync gradle until you reach step 8. This is important.
 6. Check these lines and remove the comments in them:
     - [#16](https://github.com/jahirfiquitiva/Frames/blob/sample/app/build.gradle#L16)
     - [#60](https://github.com/jahirfiquitiva/Frames/blob/sample/app/build.gradle#L60)
