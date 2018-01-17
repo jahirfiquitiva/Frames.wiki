@@ -16,7 +16,7 @@ This list represents the step-to-step process to setup Frames. It's organized so
 10. [Optimize your wallpapers](https://github.com/jahirfiquitiva/Frames/wiki/Optimize-your-wallpapers-for-faster-load)
 11. [Setting up the JSON file](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-json-file)
 12. [Setting up Muzei support](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-Muzei-support)
-13. [Adding Firebase support](https://github.com/jahirfiquitiva/Frames/wiki/Adding-Firebase-support)
+13. [Enabling notifications](https://github.com/jahirfiquitiva/Frames/wiki/Enabling-notifications)
 
 14. Publish your app! 😃 
 15. [Update to latest version](https://github.com/jahirfiquitiva/Frames/wiki/How-to-update)
