@@ -42,7 +42,7 @@ Notifications are enabled by default now, if you don't want them to be enabled y
 2. A new `collection` view style was added:
 
 <p align="center">
-<img src="https://github.com/jahirfiquitiva/Frames/raw/images/15.png" height="300"/>
+<img src="https://github.com/jahirfiquitiva/Frames/raw/master/art/15.png" height="300"/>
 </p>
 
   Enable it using this value in `frames_configs.xml`:
