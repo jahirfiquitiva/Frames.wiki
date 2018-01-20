@@ -24,6 +24,18 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 2.1.8:
+
+Notifications are enabled by default now, if you don't want them to be enabled you can easily set this config to `false` in `app/src/main/res/values/frames_configs.xml`:
+
+```xml
+<!-- Do you want notifications to be enabled for all your users?
+-       True means yes
+-       False means no
+-->
+<bool name="notifications_enabled_by_default">true</bool>
+```
+
 #### v 2.1.5 and up:
 1. Many things in the project changed, but it's all for good. Please kindly [check my last commit](https://github.com/jahirfiquitiva/Frames/commit/5ce5639f176dffc7b31d9102a6d21ed2632f9c0e) and apply these changes to your project :)
 
