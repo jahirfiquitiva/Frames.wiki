@@ -17,6 +17,6 @@ This list represents the step-to-step process to setup Frames. It's organized so
 11. [Setting up the JSON file](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-json-file)
 12. [Setting up Muzei support](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-Muzei-support)
 13. [Enabling notifications](https://github.com/jahirfiquitiva/Frames/wiki/Enabling-notifications)
-
-14. Publish your app! 😃 
-15. [Update to latest version](https://github.com/jahirfiquitiva/Frames/wiki/How-to-update)
+14. [Update your app's changelog](https://github.com/jahirfiquitiva/Frames/wiki/Setting-app's-changelog)
+15. Publish your app! 😃 
+16. [Update to latest version](https://github.com/jahirfiquitiva/Frames/wiki/How-to-update)
