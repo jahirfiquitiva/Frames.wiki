@@ -29,6 +29,7 @@ Check if you have done the required changes for the newest versions and do them 
 2. Update the proguard files:
     * [`proguard-android-optimize.txt`](https://github.com/jahirfiquitiva/Frames/blob/sample/app/proguard-android-optimize.txt)
     * [`proguard-rules.pro`](https://github.com/jahirfiquitiva/Frames/blob/sample/app/proguard-rules.pro)
+3. Changelog support has been added. Check how to set it up [here](https://github.com/jahirfiquitiva/Frames/wiki/Setting-app's-changelog).
 
 #### v 2.1.8:
 
