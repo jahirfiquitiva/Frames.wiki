@@ -24,6 +24,12 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 2.2.9:
+1. Update your build.gradle to match the new [`app/build.gradle` file](https://github.com/jahirfiquitiva/Frames/blob/sample/app/build.gradle)
+2. Update the proguard files:
+    * [`proguard-android-optimize.txt`](https://github.com/jahirfiquitiva/Frames/blob/sample/app/proguard-android-optimize.txt)
+    * [`proguard-rules.pro`](https://github.com/jahirfiquitiva/Frames/blob/sample/app/proguard-rules.pro)
+
 #### v 2.1.8:
 
 1. OneSignal plugin version is now explicitly defined due to some issues. Check the new `app/build.gradle` file [here](https://github.com/jahirfiquitiva/Frames/blob/sample/app/build.gradle#L19).
