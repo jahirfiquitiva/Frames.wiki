@@ -24,7 +24,7 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
-#### v 2.3.5:
+#### v 2.3.5 ~ v 2.3.8:
 Easy as doing the same changes in the files that [this comparison](https://github.com/jahirfiquitiva/Frames/compare/be4d016...sample) shows. Basically just some minor version updates :wink: 
 
 #### v 2.2.9:
