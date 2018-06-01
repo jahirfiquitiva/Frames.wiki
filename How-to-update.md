@@ -24,6 +24,9 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 2.4.1:
+Easy as doing the same changes in the files that [this commit](https://github.com/jahirfiquitiva/Frames/commit/ee1aeb6995c8c37d30d07e426c5eceb53787a546?diff=split) shows. :wink: 
+
 #### v 2.3.5 ~ v 2.3.8:
 Easy as doing the same changes in the files that [this comparison](https://github.com/jahirfiquitiva/Frames/compare/be4d016...sample) shows. Basically just some minor version updates :wink: 
 
