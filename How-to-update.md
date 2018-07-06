@@ -25,8 +25,7 @@ Whenever a new release is available **and** it requires extra changes for your s
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
 #### v 2.4.7:
-Easy as doing the same changes in the files that [this commit]
-(https://github.com/jahirfiquitiva/Frames/commit/2bf9ea2596e720d258d26fda638f0309fd9b6ac7) shows.
+Easy as doing the same changes in the files that [this commit](https://github.com/jahirfiquitiva/Frames/commit/2bf9ea2596e720d258d26fda638f0309fd9b6ac7) shows.
 
 #### v 2.4.3:
 Easy as doing the same changes in the files that [this commit](https://github.com/jahirfiquitiva/Frames/commit/2ab4b07ae89b70b946394797f750339d4b6acf76) shows.
