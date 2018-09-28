@@ -24,6 +24,9 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 2.5.2:
+Check the changes in [this commit](https://github.com/jahirfiquitiva/Frames/commit/1ce5f037224408da829b5ed26d1548e068bb8575)
+
 #### v 2.5.1:
 Update the [`dependencies.gradle`](https://github.com/jahirfiquitiva/Frames/blob/sample/dependencies.gradle) file.
 
