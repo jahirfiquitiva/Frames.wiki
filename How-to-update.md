@@ -26,6 +26,7 @@ Check if you have done the required changes for the newest versions and do them 
 
 #### v 2.6.0:
 Update the following files:
+- [`gradle/wrapper/gradle-wrapper.properties`](https://github.com/jahirfiquitiva/Frames/blob/sample/gradle/wrapper/gradle-wrapper.properties)
 - [`gradle.properties`](https://github.com/jahirfiquitiva/Frames/blob/sample/gradle.properties)
 - [`dependencies.gradle`](https://github.com/jahirfiquitiva/Frames/blob/sample/dependencies.gradle)
 - [`build.gradle`](https://github.com/jahirfiquitiva/Frames/blob/sample/build.gradle)
