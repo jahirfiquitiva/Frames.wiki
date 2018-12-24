@@ -34,6 +34,8 @@ Update the following files:
 - [`app/src/main/AndroidManifest.xml`](https://github.com/jahirfiquitiva/Frames/blob/sample/app/src/main/AndroidManifest.xml)
 - [`MuzeiService.kt`](https://github.com/jahirfiquitiva/Frames/blob/sample/app/src/main/kotlin/jahirfiquitiva/apps/frames/sample/MuzeiService.kt)
 
+Then delete the folder `.idea/libraries/` and all `build` folders, and then restart Android Studio using the `Invalidate Caches and Restart` option.
+
 #### v 2.5.2:
 Check the changes in [this commit](https://github.com/jahirfiquitiva/Frames/commit/1ce5f037224408da829b5ed26d1548e068bb8575)
 
