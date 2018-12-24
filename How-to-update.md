@@ -26,6 +26,7 @@ Check if you have done the required changes for the newest versions and do them 
 
 #### v 2.6.0:
 Update the following files:
+- [`build.gradle`](https://github.com/jahirfiquitiva/Frames/blob/sample/build.gradle)
 - [`app/build.gradle`](https://github.com/jahirfiquitiva/Frames/blob/sample/app/build.gradle)
 - [`app/proguard-rules.pro`](https://github.com/jahirfiquitiva/Frames/blob/sample/app/proguard-rules.pro)
 - [`app/src/main/AndroidManifest.xml`](https://github.com/jahirfiquitiva/Frames/blob/sample/app/src/main/AndroidManifest.xml)
