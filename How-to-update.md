@@ -24,6 +24,9 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 2.6.2:
+Check the changes in [this commit](https://github.com/jahirfiquitiva/Frames/commit/898f7632c93748a62e1a721490581243871989d3)
+
 #### v 2.6 and newer:
 Update the following files:
 - [`gradle/wrapper/gradle-wrapper.properties`](https://github.com/jahirfiquitiva/Frames/blob/sample/gradle/wrapper/gradle-wrapper.properties)
