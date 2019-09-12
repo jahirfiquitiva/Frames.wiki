@@ -24,6 +24,9 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 2.7.4:
+Add [this line](https://github.com/jahirfiquitiva/Frames/blob/sample/app/src/main/AndroidManifest.xml#L34) to the app's `AndroidManifest.xml`
+
 #### v 2.7.3:
 Check the changes in [this commit](https://github.com/jahirfiquitiva/Frames/commit/878fb2f2396a84d22f0cf3630f299f6e1e44f1ff)
 
