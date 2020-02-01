@@ -28,8 +28,7 @@ class MainActivity : FramesActivity() {
      */
     override fun getLicenseChecker():PiracyChecker? {
         destroyChecker() // Important
-        if (BuildConfig.DEBUG) return null
-        return super.getLicenseChecker()
+        return if (BuildConfig.DEBUG) null else super.getLicenseChecker()
     }
 ````
 
