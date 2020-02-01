@@ -11,7 +11,7 @@ compile('com.jahirfiquitiva:Frames:{latest version}@aar') {
 }
 ```
 
-Replace `{latest version}` with the last version code from [![JitPack](https://jitpack.io/v/com.jahirfiquitiva/Frames.svg)](https://jitpack.io/#com.jahirfiquitiva/Frames)
+Replace `{latest version}` with the last version code from [![JitPack](https://jitpack.io/v/dev.jahir/Frames.svg)](https://jitpack.io/#dev.jahir/Frames)
 
 Continue reading just in case bigger changes are required ;)
 
@@ -23,6 +23,9 @@ Continue reading just in case bigger changes are required ;)
 Whenever a new release is available **and** it requires extra changes for your setup, this is the section where they will be mentioned.
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
+
+#### v 2.7.8+:
+The dashboard was rewritten from scratch. Read the wiki for any changes.
 
 #### v 2.7.4:
 Add [this line](https://github.com/jahirfiquitiva/Frames/blob/sample/app/src/main/AndroidManifest.xml#L34) to the app's `AndroidManifest.xml`
