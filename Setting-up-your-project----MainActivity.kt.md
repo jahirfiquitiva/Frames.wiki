@@ -68,7 +68,7 @@ This bad import would look like this
 ```kotlin
 import dev.jahir.frames.app.BuildConfig
 ```
-Where `apps` will have a red color. All you have to do to fix this error is change the line above to:
+Where it will have a red color. All you have to do to fix this error is change the line above to:
 ```kotlin
 import your.package.name.BuildConfig
 ```
