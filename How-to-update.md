@@ -2,16 +2,14 @@
 
 Updating is pretty easy. You just need to upgrade Frames library version.
 
-To do it, go to the `build.gradle` file inside `app` folder.
+To do it, go to the `buildSrc/src/main/java/Versions.kt` file inside `app` folder.
 
 Then look for these lines:
-```gradle
-compile('com.jahirfiquitiva:Frames:{latest version}@aar') {
-    transitive = true
-}
+```kotlin
+const val frames = "2.7.8"
 ```
 
-Replace `{latest version}` with the last version code from [![JitPack](https://jitpack.io/v/dev.jahir/Frames.svg)](https://jitpack.io/#dev.jahir/Frames)
+Update the version code with the latest from [![JitPack](https://jitpack.io/v/dev.jahir/Frames.svg)](https://jitpack.io/#dev.jahir/Frames)
 
 Continue reading just in case bigger changes are required ;)
 
