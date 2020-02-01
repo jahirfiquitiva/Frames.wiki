@@ -12,7 +12,7 @@ This list represents the step-to-step process to setup Frames. It's organized so
 6. [Setting `MainActivity.kt` up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-project----MainActivity.kt)
 7. [Setting `strings.xml` up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-strings.xml)
 8. [Setting `frames_setup.xml` up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-frames_setup.xml)
-9. [Setting up Credits](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-project----credits_configs.xml)
+9. [Setting up Credits](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-project--about_setup.xml)
 10. [Optimize your wallpapers](https://github.com/jahirfiquitiva/Frames/wiki/Optimize-your-wallpapers-for-faster-load)
 11. [Setting up the JSON file](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-json-file)
 12. [Setting up Muzei support](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-Muzei-support)
