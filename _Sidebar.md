@@ -1,4 +1,4 @@
-# [Support development 😄 ](https://www.jahirfiquitiva.com/support)
+# [Support development 😄 ](https://jahir.dev/donate)
 
 # Setup process
 
