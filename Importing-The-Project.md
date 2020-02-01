@@ -17,6 +17,6 @@
 - Right click on `kotlin` directory.
 - Choose `new > package`.
 - Enter your package name into the window eg. `com.package.name`.
-- From expanded default package directory `jahirfiquitiva/apps/frames/sample/` select all `*.kt` files and cut them (using ctrl+x).
+- From expanded default package directory `dev/jahir/frames/app` select all `*.kt` files and cut them (using ctrl+x).
 - Paste these files into your own package directory.
 - Delete default (now empty) package directory.
