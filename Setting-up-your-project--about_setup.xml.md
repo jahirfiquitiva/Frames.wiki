@@ -1,4 +1,4 @@
-Open `credits_configs.xml` file that is located in `/app/src/main/res/values/credits_configs.xml`
+Open `about_setup.xml` file that is located in `/app/src/main/res/values/about_setup.xml`
 
 This file allows you to modify cards in the about screen and it looks like this:
 ````xml
