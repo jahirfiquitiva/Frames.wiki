@@ -2,7 +2,7 @@
 
 Updating is pretty easy. You just need to upgrade Frames library version.
 
-To do it, go to the `buildSrc/src/main/java/Versions.kt` file inside `app` folder.
+To do it, go to the `buildSrc/src/main/java/Versions.kt` file.
 
 Then look for these lines:
 ```kotlin
