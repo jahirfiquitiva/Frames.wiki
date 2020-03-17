@@ -6,7 +6,7 @@ To do it, go to the `buildSrc/src/main/java/Versions.kt` file.
 
 Then look for these lines:
 ```kotlin
-const val frames = "2.7.8"
+const val frames = "x.x.x"
 ```
 
 Update the version code with the latest from [![JitPack](https://jitpack.io/v/dev.jahir/Frames.svg)](https://jitpack.io/#dev.jahir/Frames)
@@ -21,6 +21,12 @@ Continue reading just in case bigger changes are required ;)
 Whenever a new release is available **and** it requires extra changes for your setup, this is the section where they will be mentioned.
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
+
+#### v 3.0.4:
+Apply the changes in these commits:
+- [Update versions](https://github.com/jahirfiquitiva/Frames/commit/53f144241f147d080e3b0c1cccedfdd44fda062d)
+- [Update proguard rules](https://github.com/jahirfiquitiva/Frames/commit/cbd286fc5f33509b175abbcbb7985e3a10d5e270)
+- [Enable multidex](https://github.com/jahirfiquitiva/Frames/commit/af03c028124fb02678f425c152cdfba647c58b0a)
 
 #### v 2.7.8+:
 The dashboard was rewritten from scratch. Read the wiki for any changes.
