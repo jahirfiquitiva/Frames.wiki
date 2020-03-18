@@ -8,7 +8,7 @@ class MainActivity : FramesActivity() {
      * These things here have the default values. You can delete the ones you don't want to change
      * and/or modify the ones you want to.
      */
-    override val donationsEnabled = true
+    override val billingEnabled = true
     
     override fun amazonInstallsEnabled():Boolean = false
     override fun checkLPF():Boolean = true
@@ -34,7 +34,7 @@ class MainActivity : FramesActivity() {
 
 ## What does every line do?
 ```kotlin
-override val donationsEnabled = true
+override val billingEnabled = true
 ```
 If you plan to provide in-app purchases, keep this function unchanged, otherwise set it to `false`.
 If it is set to `true`, be sure that you [enable the required permission](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-AndroidManifest.xml#enabling-donations) in `AndroidManifest.xml`
