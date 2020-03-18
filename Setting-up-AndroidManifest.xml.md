@@ -5,9 +5,9 @@ You will find the `AndroidManifest.xml` file under `app/src/main`. Here are the 
 ```xml
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
           xmlns:tools="http://schemas.android.com/tools"
-          package="jahirfiquitiva.apps.frames.sample">
+          package="dev.jahir.frames.app">
 ````
-In `AndroidManifest.xml`, find the lines shown above. In the last line of this block, replace `jahirfiquitiva.apps.frames.sample` with your app's package name. This is crucial for everything to function properly.
+In `AndroidManifest.xml`, find the lines shown above. In the last line of this block, replace `dev.jahir.frames.app` with your app's package name. This is crucial for everything to function properly.
 
 ## Enabling donations
 In `AndroidManifest.xml` you can find these lines:
