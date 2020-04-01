@@ -1,4 +1,4 @@
-## Optimal JSON format
+## JSON format
 
 ```json
 [
