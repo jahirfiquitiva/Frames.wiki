@@ -22,6 +22,9 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 3.1.2:
+The `frames_setup.xml` file was split in 2 and the new `dashboard_setup.xml` has been created. Be sure to set them up.
+
 #### v 3.0.4:
 Apply the changes in these commits:
 - [Update versions](https://github.com/jahirfiquitiva/Frames/commit/53f144241f147d080e3b0c1cccedfdd44fda062d)
