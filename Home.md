@@ -27,9 +27,10 @@ This list represents the step-to-step process to setup Frames. It's organized so
 7. [Setting `strings.xml` up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-strings.xml)
 8. [Setting `frames_setup.xml` up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-frames_setup.xml)
 9. [Setting up Credits](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-project--about_setup.xml)
-10. [Optimize your wallpapers](https://github.com/jahirfiquitiva/Frames/wiki/Optimize-your-wallpapers-for-faster-load)
-11. [Setting up the JSON file](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-json-file)
-12. [Enabling notifications](https://github.com/jahirfiquitiva/Frames/wiki/Enabling-notifications)
-13. [Update your app's changelog](https://github.com/jahirfiquitiva/Frames/wiki/Setting-app's-changelog)
-14. Publish your app! 😃 
-15. [Update to latest version](https://github.com/jahirfiquitiva/Frames/wiki/How-to-update)
+10. [Setting custom styles](https://github.com/jahirfiquitiva/Frames/wiki/Setting-custom-styles)
+11. [Optimize your wallpapers](https://github.com/jahirfiquitiva/Frames/wiki/Optimize-your-wallpapers-for-faster-load)
+12. [Setting up the JSON file](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-json-file)
+13. [Enabling notifications](https://github.com/jahirfiquitiva/Frames/wiki/Enabling-notifications)
+14. [Update your app's changelog](https://github.com/jahirfiquitiva/Frames/wiki/Setting-app's-changelog)
+15. Publish your app! 😃 
+16. [Update to latest version](https://github.com/jahirfiquitiva/Frames/wiki/How-to-update)
