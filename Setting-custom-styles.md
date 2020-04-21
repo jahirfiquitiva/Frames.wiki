@@ -15,7 +15,7 @@ To set custom fonts in these, be sure to fill the following attributes:
 
 By default Frames provides some styles that you can keep if you're ok with them (which are the default set there).
 
-To use your custom fonts, create a `fonts` folder like `app/src/main/res/fonts`. Put your font files there, and also create a custom font family XML there. Learn [how to create them here](https://developer.android.com/guide/topics/ui/look-and-feel/fonts-in-xml).
+To use your custom fonts, create a `font` folder like `app/src/main/res/font`. Put your font files there, and also create a custom font family XML there. Learn [how to create them here](https://developer.android.com/guide/topics/ui/look-and-feel/fonts-in-xml).
 
 
 Next step is to update the attributes in styles to point to your font family **`xml`** s. Be sure to **NOT** point the font files (`.ttf`, `.otf`, etc.)
