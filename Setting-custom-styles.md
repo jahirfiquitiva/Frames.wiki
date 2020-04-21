@@ -32,6 +32,11 @@ The result in every style would be something like:
 
 Check the `MyApp.BottomNavigationView` style information written in `styles.xml`
 
+## Shape Theming
+
+Check the file `app/src/main/res/values/shape_styles.xml` and read the [Shape Theming documentation](https://material.io/develop/android/theming/shape/)
+
+
 ## Important Note
 
 If you want to go deeper and change the whole app fonts, or any additional styles, you will have to figure it out on your own, as support will **NOT** be provided for such kind of changes.
