@@ -34,7 +34,7 @@ Check the `MyApp.BottomNavigationView` style information written in `styles.xml`
 
 ## Important Note
 
-If you want to go deeper and change the whole app fonts, you will have to figure it out on your own, as support will **NOT** be provided for such kind of changes.
+If you want to go deeper and change the whole app fonts, or any additional styles, you will have to figure it out on your own, as support will **NOT** be provided for such kind of changes.
 
 Technically, with these styles you could customize your app as much as you'd like if you're brave enough to try.
 Learn more about app theming at:
