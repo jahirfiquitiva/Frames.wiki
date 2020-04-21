@@ -23,7 +23,7 @@ Whenever a new release is available **and** it requires extra changes for your s
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
 #### v 3.2.1:
-If you want to customize your app even more that you already can, you might want to apply the changes in [this commit](38add461)
+If you want to customize your app even more that you already can, you might want to apply the changes in [this commit](https://github.com/jahirfiquitiva/Frames/commit/38add46116a4cc5208cfd7afcfdb083036b53f28)
 
 #### v 3.1.3:
 Check the changes in [this commit](https://github.com/jahirfiquitiva/Frames/commit/f0a83268112b5c3f51f6fb47eddfc83fc9c9dff1)
