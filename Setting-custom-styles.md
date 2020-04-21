@@ -1,9 +1,9 @@
 # Setting custom styles
 
 In `app/src/main/res/values/styles.xml`, you will find 3 important styles:
-- MyApp.SplashScreen
-- MyApp.Default
-- MyApp.Default.Amoled
+- `MyApp.SplashScreen`
+- `MyApp.Default`
+- `MyApp.Default.Amoled`
 
 ## Custom Fonts
 
