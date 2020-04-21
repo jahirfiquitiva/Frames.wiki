@@ -25,10 +25,13 @@ The result in every style would be something like:
 	<item name="customFontNormal">@font/my_custom_normal_font_family</item>
 ```
 
-Note:
-`@font/my_custom_*_font_family` is just for reference. As I said before, it should be the name of your font family **`xml`** s.
+> `@font/my_custom_*_font_family` is just for reference. As I said before, it should be the name of your font family **`xml`** s.
 
-## Additional Note
+## Bottom Navigation
+
+Check the `MyApp.BottomNavigationView` style information written in `styles.xml`
+
+## Important Note
 
 If you want to go deeper and change the whole app fonts, you will have to figure it out on your own, as support will **NOT** be provided for such kind of changes.
 
