@@ -22,6 +22,9 @@ Whenever a new release is available **and** it requires extra changes for your s
 
 Check if you have done the required changes for the newest versions and do them if you haven't.
 
+#### v 3.3.1:
+Check the changes in [this commit](https://github.com/jahirfiquitiva/Frames/commit/132b7a02ecacc0208dc33c8ee497377616eca79e)
+
 #### v 3.2.6:
 You can now change [snackbars](https://material.io/components/snackbars) colors. Be sure to set them up in [`colors.xml` file](https://github.com/jahirfiquitiva/Frames/blob/sample/app/src/main/res/values/colors.xml)
 
