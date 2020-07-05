@@ -4,7 +4,7 @@ You can send your users notifications via [_OneSignal_](https://onesignal.com/) 
 Do not sync, clean, or rebuild your project while setting up notifications in code.
 
 ## Configure Platforms
-Follow [this tutorial](https://documentation.onesignal.com/docs/generate-a-google-server-api-key) to create a _Firebase_ Project and configure _OneSignal_. Note down the _Firebase_ Sender ID and _OneSignal_ App ID.
+Follow [this tutorial](https://documentation.onesignal.com/docs/generate-a-google-server-api-key) to create a _Firebase_ Project and set up _OneSignal_. Note down the _Firebase_ Sender ID and _OneSignal_ App ID.
 
 ## Uncomment Code
 ### _app/build.gradle_
