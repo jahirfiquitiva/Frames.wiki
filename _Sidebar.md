@@ -7,7 +7,7 @@ This list represents the step-to-step process to setup Frames. It's organized so
 1. [First steps](https://github.com/jahirfiquitiva/Frames/wiki/Importing-The-Project)
 2. [Setting up your project](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-project)
 3. [Setting `AndroidManifest.xml` up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-AndroidManifest.xml)
-4. [Change app icons](https://github.com/jahirfiquitiva/Frames/wiki/Changing-app-launcher-and-splash-screen-icons)
+4. [Set App Icon](https://github.com/jahirfiquitiva/Frames/wiki/Set-App-Icon)
 5. [Setting colors up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-colors.xml)
 6. [Setting `MainActivity.kt` up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-project----MainActivity.kt)
 7. [Setting `strings.xml` up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-strings.xml)
