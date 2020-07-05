@@ -21,3 +21,7 @@ This list represents the step-to-step process to setup Frames. It's organized so
 1. [Update your app's changelog](https://github.com/jahirfiquitiva/Frames/wiki/Setting-app's-changelog)
 1. Publish your app! 😃 
 1. [Update to latest version](https://github.com/jahirfiquitiva/Frames/wiki/How-to-update)
+
+# Optional
+1. [Enable Notifications](https://github.com/jahirfiquitiva/Frames/wiki/Enable-Notifications)
+1. [Use Donations](https://github.com/jahirfiquitiva/Frames/wiki/Use-Donations
