@@ -1,4 +1,4 @@
-# Enable Billing Permission
+## Enable Billing Permission
 This requires editing two files.
 
 ### Enable `com.android.vending.BILLING`
@@ -19,7 +19,7 @@ override val billingEnabled = false
 Replace `false` with `true`.
 
 
-# Add Products
+## Add Products
 > **New to Products?**  
 [See the documentation](https://developer.android.com/google/play/billing/billing_overview#in-app-product-configuration-options) to get started.
 
