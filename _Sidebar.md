@@ -17,9 +17,12 @@ This list represents the step-to-step process to setup Frames. It's organized so
 1. [Setting custom styles](https://github.com/jahirfiquitiva/Frames/wiki/Setting-custom-styles)
 1. [Optimize your wallpapers](https://github.com/jahirfiquitiva/Frames/wiki/Optimize-your-wallpapers-for-faster-load)
 1. [Setting up the JSON file](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-json-file)
-1. [Update your app's changelog](https://github.com/jahirfiquitiva/Frames/wiki/Setting-app's-changelog)
-1. [Update to latest version](https://github.com/jahirfiquitiva/Frames/wiki/How-to-update)
+
 
 # Optional
 - [Enable Notifications](https://github.com/jahirfiquitiva/Frames/wiki/Enable-Notifications)
 - [Use Donations](https://github.com/jahirfiquitiva/Frames/wiki/Use-Donations)
+
+# Maintenance
+- [Set Changelog](https://github.com/jahirfiquitiva/Frames/wiki/Setting-app's-changelog)
+- [Update _Frames_](https://github.com/jahirfiquitiva/Frames/wiki/How-to-update)
