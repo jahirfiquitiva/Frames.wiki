@@ -1,4 +1,4 @@
-[_/buildSrc/src/main/java/MyApp.kt_](https://github.com/jahirfiquitiva/Blueprint/blob/sample/buildSrc/src/main/java/MyApp.kt) defines the ID and version information for your app:
+[_/buildSrc/src/main/java/MyApp.kt_](https://github.com/jahirfiquitiva/Frames/blob/sample/buildSrc/src/main/java/MyApp.kt) defines the ID and version information for your app:
 
 ```kotlin
 const val appId = "dev.jahir.blueprint.app"
@@ -6,7 +6,7 @@ const val version = 206
 const val versionName = "2.0.6"
 ```
 
-# Set the App ID
+## Set the App ID
 Every Android app has a unique identifier like _com.example.app_. This is used by Android and Google Play and must remain unchanged between app releases. The naming rules are as follows:
 
 + IDs must comprise at least two segments, separated by full stops.
@@ -22,7 +22,7 @@ To set the app ID, edit the following:
 const val appId = "dev.jahir.blueprint.app"
 ```
 
-# Set Version Information
+## Set Version Information
 Two versioning settings are available.
 
 ### `version`
@@ -45,7 +45,3 @@ This is a user-facing string, such as _1.2_ or _1.2 Beta 1_. To set `versionName
 ```kotlin
 const val versionName = "2.0.6"
 ```
-
-# Notes
-+ [‘Set the application ID,’ _Android Developers_](https://developer.android.com/studio/build/application-id).
-+ [‘Version your app,’ _Android Developers_](https://developer.android.com/studio/publish/versioning).
