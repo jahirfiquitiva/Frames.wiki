@@ -4,7 +4,7 @@
 
 This list represents the step-to-step process to setup Frames. It's organized so it's easier to follow. (Although you can do it in the order you want.)
 
-1. [First steps](https://github.com/jahirfiquitiva/Frames/wiki/Importing-The-Project)
+1. [Get Started](https://github.com/jahirfiquitiva/Frames/wiki/Get-Started)
 1. [Set Basic Values](https://github.com/jahirfiquitiva/Frames/wiki/Set-Basic-Values)
 1. [Setting `AndroidManifest.xml` up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-AndroidManifest.xml)
 1. [Set App Icon](https://github.com/jahirfiquitiva/Frames/wiki/Set-App-Icon)
