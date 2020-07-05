@@ -19,7 +19,7 @@ override fun getLicenseChecker():PiracyChecker? {
 }
 ```
 
-# Set Boolean Values
+## Set Boolean Values
 Booleans accept `true` and `false` as values. Find the following:
 
 ```kotlin
@@ -36,14 +36,14 @@ This outlines the functions of the booleans:
 | `checkLPF` | Disable app if _Lucky Patcher_ installed. |
 | `checkStores` | Disable app if third-party app store(s) installed. |
 
-# Use the License Checker
+## Use the License Checker
 The license checker disables your app if it’s been pirated. In _Google Play Console_, go to _Development Tools_ → _Services and APIs_. Copy the license key and replace the default string (_MIIBI . . ._) with your API key in the following:
 
 ```kotlin
 override fun getLicKey():String? = "MIIBIjANBgkqhkiGgKglYGYGihLuihUuhhuBlouBkuiuBIyvYV"
 ```
 
-## Disable License Checker
+### Disable License Checker
 By default, the license checker is disabled in `debug` builds. To turn it off entirely, find the following:
 
 ```kotlin
