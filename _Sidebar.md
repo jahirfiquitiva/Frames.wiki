@@ -11,7 +11,7 @@ This list represents the step-to-step process to setup Frames. It's organized so
 1. [Set App Icon](https://github.com/jahirfiquitiva/Frames/wiki/Set-App-Icon)
 1. [Set Launch Screen Image](https://github.com/jahirfiquitiva/Frames/wiki/Set-Launch-Screen-Image)
 1. [Set App Colours](https://github.com/jahirfiquitiva/Frames/wiki/Set-App-Colours)
-1. [Setting `MainActivity.kt` up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-project----MainActivity.kt)
+1. [Change Store Settings](https://github.com/jahirfiquitiva/Frames/wiki/Change-Store-Settings)
 1. [Setting `frames_setup.xml` up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-frames_setup.xml)
 1. [Setting up Credits](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-project--about_setup.xml)
 1. [Setting custom styles](https://github.com/jahirfiquitiva/Frames/wiki/Setting-custom-styles)
