@@ -1,4 +1,4 @@
-# Set Adaptive Icon
+## Set Adaptive Icon
 Adaptive Icons comprise two layers. 
 
 > **New to Adaptive Icons?**  
@@ -17,7 +17,7 @@ Navigate to [_/app/src/main/res/drawable_](https://github.com/jahirfiquitiva/Blu
 + If you’re using an image, replace _ic\_launcher\_background.xml_ with _ic\_launcher\_background.png_.
 
 
-# Set Legacy Icon
+## Set Legacy Icon
 In _/app/src/main/res_, find five directories with the _mipmap-_ prefix. In each directory overwrite _ic\_launcher.png_ (standard app icon) and _ic\_launcher\_round.png_ (round app icon).
 
 > **Note**  
