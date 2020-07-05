@@ -1,9 +1,6 @@
 # [Support development 😄 ](https://jahir.dev/donate)
 
-# Setup process
-
-This list represents the step-to-step process to setup Frames. It's organized so it's easier to follow. (Although you can do it in the order you want.)
-
+# Setup
 1. [Get Started](https://github.com/jahirfiquitiva/Frames/wiki/Get-Started)
 1. [Set Basic Values](https://github.com/jahirfiquitiva/Frames/wiki/Set-Basic-Values)
 1. [Create a Package](https://github.com/jahirfiquitiva/Frames/wiki/Create-a-Package)
