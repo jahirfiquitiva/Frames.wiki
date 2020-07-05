@@ -1,0 +1,1 @@
+On app launch, a splash screen is displayed briefly. To set the launch screen image, save your artwork as a PNG file—288 × 288 pixels in size, called _app_splash_screen_picture.png_—and place it in [_/app/src/main/res/drawable-nodpi_](https://github.com/jahirfiquitiva/Blueprint/tree/sample/app/src/main/res/drawable-nodpi).
