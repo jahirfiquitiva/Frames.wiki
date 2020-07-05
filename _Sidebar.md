@@ -24,4 +24,4 @@ This list represents the step-to-step process to setup Frames. It's organized so
 
 # Optional
 1. [Enable Notifications](https://github.com/jahirfiquitiva/Frames/wiki/Enable-Notifications)
-1. [Use Donations](https://github.com/jahirfiquitiva/Frames/wiki/Use-Donations
+1. [Use Donations](https://github.com/jahirfiquitiva/Frames/wiki/Use-Donations)
