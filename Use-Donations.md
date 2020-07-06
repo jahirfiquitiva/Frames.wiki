@@ -23,7 +23,7 @@ Replace `false` with `true`.
 > **New to Products?**  
 [See the documentation](https://developer.android.com/google/play/billing/billing_overview#in-app-product-configuration-options) to get started.
 
-In [/app/src/main/res/values/dashboard_setup.xml](https://github.com/jahirfiquitiva/Frames/blob/sample/app/src/main/res/values/dashboard_setup.xml), find the following:
+In [_/app/src/main/res/values/dashboard_setup.xml_](https://github.com/jahirfiquitiva/Frames/blob/sample/app/src/main/res/values/dashboard_setup.xml), find the following:
 
 ```xml
 <string-array name="donation_items">
