@@ -28,13 +28,13 @@ A parent array houses wallpaper objects, which require two key–value pairs: `n
 
 Wallpaper objects accept nine key–value pairs in total.
 
-| Key                                                                 | Data Type | Definition                | Notes                                          |
-| ------------------------------------------------------------------- | --------- | ------------------------- | ---------------------------------------------- |
-| `name`                                                              | String    | Wallpaper Name            |                                                |
-| `url`                                                               | String    | Wallpaper Image           | Direct URL                                     |
+| Key                                                                 | Data Type | Definition                | Notes                |
+| ------------------------------------------------------------------- | --------- | ------------------------- | -------------------- |
+| `name`                                                              | String    | Wallpaper Name            |                      |
+| `url`                                                               | String    | Wallpaper Image           | Direct URL           |
 | `author` ![](https://img.shields.io/badge/-Optional-inactive)       | String    | Wallpaper Author          |
-| `thumbnail` ![](https://img.shields.io/badge/-Optional-inactive)    | String    | Thumbnail Image           | Direct URL                                     |
-| `collections` ![](https://img.shields.io/badge/-Optional-inactive)  | String    | Collections to Include In | Comma-Separated List (`COLLECTION,COLLECTION`) |
+| `thumbnail` ![](https://img.shields.io/badge/-Optional-inactive)    | String    | Thumbnail Image           | Direct URL           |
+| `collections` ![](https://img.shields.io/badge/-Optional-inactive)  | String    | Collections to Include In | Comma-Separated List |
 | `downloadable` ![](https://img.shields.io/badge/-Optional-inactive) | Boolean   | Allows Downloading        |
 | `size` ![](https://img.shields.io/badge/-Optional-inactive)         | Integer   | File Size in Bytes        |
 | `dimensions` ![](https://img.shields.io/badge/-Optional-inactive)   | String    | Image Resolution          |
