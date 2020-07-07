@@ -11,13 +11,13 @@
 1. [Change Store Settings](https://github.com/jahirfiquitiva/Frames/wiki/Change-Store-Settings)
 1. [Setting `frames_setup.xml` up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-frames_setup.xml)
 1. [Setting up Credits](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-project--about_setup.xml)
-1. [Setting custom styles](https://github.com/jahirfiquitiva/Frames/wiki/Setting-custom-styles)
 1. [Add Wallpapers](https://github.com/jahirfiquitiva/Frames/wiki/Add-Wallpapers)
 
 
 # Optional
 - [Enable Notifications](https://github.com/jahirfiquitiva/Frames/wiki/Enable-Notifications)
 - [Use Donations](https://github.com/jahirfiquitiva/Frames/wiki/Use-Donations)
+- [Customise Styles](https://github.com/jahirfiquitiva/Frames/wiki/Setting-custom-styles)
 
 # Maintenance
 - [Set Changelog](https://github.com/jahirfiquitiva/Frames/wiki/Set-Changelog)
