@@ -12,7 +12,6 @@
 1. [Setting `frames_setup.xml` up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-frames_setup.xml)
 1. [Setting up Credits](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-project--about_setup.xml)
 1. [Setting custom styles](https://github.com/jahirfiquitiva/Frames/wiki/Setting-custom-styles)
-1. [Optimize your wallpapers](https://github.com/jahirfiquitiva/Frames/wiki/Optimize-your-wallpapers-for-faster-load)
 1. [Add Wallpapers](https://github.com/jahirfiquitiva/Frames/wiki/Add-Wallpapers)
 
 
