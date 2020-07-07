@@ -10,9 +10,8 @@
 1. [Set App Colours](https://github.com/jahirfiquitiva/Frames/wiki/Set-App-Colours)
 1. [Change Store Settings](https://github.com/jahirfiquitiva/Frames/wiki/Change-Store-Settings)
 1. [Setting `frames_setup.xml` up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-frames_setup.xml)
-1. [Setting up Credits](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-project--about_setup.xml)
 1. [Add Wallpapers](https://github.com/jahirfiquitiva/Frames/wiki/Add-Wallpapers)
-
+1. [Setting up Credits](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-project--about_setup.xml)
 
 # Optional
 - [Enable Notifications](https://github.com/jahirfiquitiva/Frames/wiki/Enable-Notifications)
