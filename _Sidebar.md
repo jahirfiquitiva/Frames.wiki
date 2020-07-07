@@ -21,5 +21,5 @@
 - [Use Donations](https://github.com/jahirfiquitiva/Frames/wiki/Use-Donations)
 
 # Maintenance
-- [Set Changelog](https://github.com/jahirfiquitiva/Frames/wiki/Setting-app's-changelog)
+- [Set Changelog](https://github.com/jahirfiquitiva/Frames/wiki/Set-Changelog)
 - [Update _Frames_](https://github.com/jahirfiquitiva/Frames/wiki/How-to-update)
