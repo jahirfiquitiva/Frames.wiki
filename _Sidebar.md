@@ -20,4 +20,4 @@
 
 # Maintenance
 - [Set Changelog](https://github.com/jahirfiquitiva/Frames/wiki/Set-Changelog)
-- [Update _Frames_](https://github.com/jahirfiquitiva/Frames/wiki/How-to-update)
+- [Update _Frames_](https://github.com/jahirfiquitiva/Frames/wiki/Update-Frames)
