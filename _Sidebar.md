@@ -16,7 +16,7 @@
 # Optional
 - [Enable Notifications](https://github.com/jahirfiquitiva/Frames/wiki/Enable-Notifications)
 - [Use Donations](https://github.com/jahirfiquitiva/Frames/wiki/Use-Donations)
-- [Customise Styles](https://github.com/jahirfiquitiva/Frames/wiki/Setting-custom-styles)
+- [Customise Styles](https://github.com/jahirfiquitiva/Frames/wiki/Customise-Styles)
 
 # Maintenance
 - [Set Changelog](https://github.com/jahirfiquitiva/Frames/wiki/Set-Changelog)
