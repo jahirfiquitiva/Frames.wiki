@@ -1,0 +1,30 @@
+In _buildSrc/src/main/java/Versions.kt_, replace the content of `frames` with ![](https://img.shields.io/github/v/release/jahirfiquitiva/Frames?label=%20), skipping the _v_. Find release notes for versions requiring additional changes below.
+```kt
+const val frames = ""
+```
+
+## Release Notes
+
+### Frames 3.3.1
+
+- Copy all changes from [this commit](https://github.com/jahirfiquitiva/Frames/commit/132b7a02ecacc0208dc33c8ee497377616eca79e).
+
+### Frames 3.2.1
+
+- Copy all changes from [this commit](https://github.com/jahirfiquitiva/Frames/commit/38add46116a4cc5208cfd7afcfdb083036b53f28).
+
+### Frames 3.1.3
+
+- Copy all changes from [this commit](https://github.com/jahirfiquitiva/Frames/commit/f0a83268112b5c3f51f6fb47eddfc83fc9c9dff1).
+
+### Frames 3.1.2:
+
+- Review the settings in _/app/src/main/res/values/dashboard_setup.xml_.
+
+### Frames 3.0.4
+
+- Copy all changes from the following commits: [1](https://github.com/jahirfiquitiva/Frames/commit/53f144241f147d080e3b0c1cccedfdd44fda062d), [2](https://github.com/jahirfiquitiva/Frames/commit/cbd286fc5f33509b175abbcbb7985e3a10d5e270), [3](https://github.com/jahirfiquitiva/Frames/commit/af03c028124fb02678f425c152cdfba647c58b0a).
+
+## Archive
+
+Find release notes for _Frames_ 2.X [here](https://rentry.co/qmxbf).
