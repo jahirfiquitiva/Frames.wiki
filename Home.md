@@ -14,23 +14,25 @@ I have created a cool website to help you getting started with any of my dashboa
 <img src="http://jahirfiquitiva.com/share/support_my_work.svg?maxAge=432000" width="200"/>
 </a>
 
-# Setup process
+# Setup
+1. [Get Started](https://github.com/jahirfiquitiva/Frames/wiki/Get-Started)
+1. [Set Basic Values](https://github.com/jahirfiquitiva/Frames/wiki/Set-Basic-Values)
+1. [Create a Package](https://github.com/jahirfiquitiva/Frames/wiki/Create-a-Package)
+1. [Set App Name](https://github.com/jahirfiquitiva/Frames/wiki/Set-App-Name)
+1. [Set App Icon](https://github.com/jahirfiquitiva/Frames/wiki/Set-App-Icon)
+1. [Set Launch Screen Image](https://github.com/jahirfiquitiva/Frames/wiki/Set-Launch-Screen-Image)
+1. [Set App Colours](https://github.com/jahirfiquitiva/Frames/wiki/Set-App-Colours)
+1. [Change Store Settings](https://github.com/jahirfiquitiva/Frames/wiki/Change-Store-Settings)
+1. [Change General Settings](https://github.com/jahirfiquitiva/Frames/wiki/Change-General-Settings.xml)
+1. [Change Wallpaper Settings](https://github.com/jahirfiquitiva/Frames/wiki/Change-Wallpaper-Settings.xml)
+1. [Add Wallpapers](https://github.com/jahirfiquitiva/Frames/wiki/Add-Wallpapers)
+1. [Setting up Credits](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-project--about_setup.xml)
 
-This list represents the step-to-step process to setup Frames. It's organized so it's easier to follow. (Although you can do it in the order you want.)
+# Optional
+- [Enable Notifications](https://github.com/jahirfiquitiva/Frames/wiki/Enable-Notifications)
+- [Use Donations](https://github.com/jahirfiquitiva/Frames/wiki/Use-Donations)
+- [Customise Styles](https://github.com/jahirfiquitiva/Frames/wiki/Customise-Styles)
 
-1. [First steps](https://github.com/jahirfiquitiva/Frames/wiki/Importing-The-Project)
-2. [Setting up your project](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-project)
-3. [Setting `AndroidManifest.xml` up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-AndroidManifest.xml)
-4. [Change app icons](https://github.com/jahirfiquitiva/Frames/wiki/Changing-app-launcher-and-splash-screen-icons)
-5. [Setting colors up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-colors.xml)
-6. [Setting `MainActivity.kt` up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-project----MainActivity.kt)
-7. [Setting `strings.xml` up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-strings.xml)
-8. [Setting `frames_setup.xml` up](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-frames_setup.xml)
-9. [Setting up Credits](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-project--about_setup.xml)
-10. [Setting custom styles](https://github.com/jahirfiquitiva/Frames/wiki/Setting-custom-styles)
-11. [Optimize your wallpapers](https://github.com/jahirfiquitiva/Frames/wiki/Optimize-your-wallpapers-for-faster-load)
-12. [Setting up the JSON file](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-json-file)
-13. [Enabling notifications](https://github.com/jahirfiquitiva/Frames/wiki/Enable-Notifications)
-14. [Update your app's changelog](https://github.com/jahirfiquitiva/Frames/wiki/Setting-app's-changelog)
-15. Publish your app! 😃 
-16. [Update to latest version](https://github.com/jahirfiquitiva/Frames/wiki/How-to-update)
+# Maintenance
+- [Set Changelog](https://github.com/jahirfiquitiva/Frames/wiki/Set-Changelog)
+- [Update _Frames_](https://github.com/jahirfiquitiva/Frames/wiki/Update-Frames)
