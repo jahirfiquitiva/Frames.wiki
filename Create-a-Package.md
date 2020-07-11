@@ -8,7 +8,7 @@ Right-click on [_/app/src/main/kotlin_](https://github.com/jahirfiquitiva/Frames
 Segments are translated to directories, so _com.example.app_ becomes _.../com/example/app_ in the file tree.
 
 ## Move Files to the Package
-Expand _/app/src/main/kotlin/dev/jahir/blueprint/app_ (that’s _dev.jahir.blueprint.app_—the default package) and cut all four files located inside. Paste these in your package and delete the default package directory.
+Expand _/app/src/main/kotlin/dev/jahir/frames/app_ (that’s _dev.jahir.frames.app_—the default package) and cut all four files located inside. Paste these in your package and delete the default package directory.
 
 ## Connect the Package
 [_/app/src/main/AndroidManifest.xml_](https://github.com/jahirfiquitiva/Frames/blob/sample/app/src/main/AndroidManifest.xml) contains a `package` attribute:
