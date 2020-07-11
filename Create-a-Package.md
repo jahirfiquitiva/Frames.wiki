@@ -14,7 +14,7 @@ Expand _/app/src/main/kotlin/dev/jahir/frames/app_ (that’s _dev.jahir.frames.a
 [_/app/src/main/AndroidManifest.xml_](https://github.com/jahirfiquitiva/Frames/blob/sample/app/src/main/AndroidManifest.xml) contains a `package` attribute:
 
 ```xml
-package="dev.jahir.blueprint.app">
+package="dev.jahir.frames.app">
 ```
 
 Edit this so it matches your package name.
