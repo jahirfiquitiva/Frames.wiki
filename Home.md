@@ -23,8 +23,8 @@ I have created a cool website to help you getting started with any of my dashboa
 1. [Set Launch Screen Image](https://github.com/jahirfiquitiva/Frames/wiki/Set-Launch-Screen-Image)
 1. [Set App Colours](https://github.com/jahirfiquitiva/Frames/wiki/Set-App-Colours)
 1. [Change Store Settings](https://github.com/jahirfiquitiva/Frames/wiki/Change-Store-Settings)
-1. [Change General Settings](https://github.com/jahirfiquitiva/Frames/wiki/Change-General-Settings.xml)
-1. [Change Wallpaper Settings](https://github.com/jahirfiquitiva/Frames/wiki/Change-Wallpaper-Settings.xml)
+1. [Change General Settings](https://github.com/jahirfiquitiva/Frames/wiki/Change-General-Settings)
+1. [Change Wallpaper Settings](https://github.com/jahirfiquitiva/Frames/wiki/Change-Wallpaper-Settings)
 1. [Add Wallpapers](https://github.com/jahirfiquitiva/Frames/wiki/Add-Wallpapers)
 1. [Setting up Credits](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-project--about_setup.xml)
 
