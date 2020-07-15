@@ -1,4 +1,4 @@
-Find a table of contents on the right.
+This is a setup guide for _Frames_. Find a table of contents on the right.
 
 ## Support Development
 
