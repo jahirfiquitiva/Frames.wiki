@@ -21,12 +21,7 @@ Navigate to _/app/src/main/res/drawable_.
 
 ## Set Legacy Icons
 
-In _/app/src/main/res_, find five directories with the _mipmap-_ prefix. In each directory overwrite _ic_launcher.png_ (standard app icon) and _ic_launcher_round.png_ (round app icon).
-
-> **Note**  
-> The standard icon may be round.
-
-Each directory houses icons of different dimensions:
+In _/app/src/main/res_, find five directories with the _mipmap-_ prefix. In each directory overwrite _ic_launcher.png_ (standard app icon) and _ic_launcher_round.png_ (round app icon). Each directory houses icons of different dimensions:
 
 | Directory Name   | Asset Size   |
 | ---------------- | ------------ |
