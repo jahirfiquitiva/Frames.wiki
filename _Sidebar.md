@@ -1,4 +1,7 @@
-# [Support development 😄 ](https://jahir.dev/donate)
+# Links
+
+- [Support Development](https://jahir.dev/donate)
+- [_DashBud_](https://dashbud.dev/)
 
 # Setup
 
