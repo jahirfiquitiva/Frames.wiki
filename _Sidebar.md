@@ -13,7 +13,7 @@
 1. [Change General Settings](https://github.com/jahirfiquitiva/Frames/wiki/Change-General-Settings)
 1. [Change Wallpaper Settings](https://github.com/jahirfiquitiva/Frames/wiki/Change-Wallpaper-Settings)
 1. [Add Wallpapers](https://github.com/jahirfiquitiva/Frames/wiki/Add-Wallpapers)
-1. [Setting up Credits](https://github.com/jahirfiquitiva/Frames/wiki/Setting-up-your-project--about_setup.xml)
+1. [Add Credits](https://github.com/jahirfiquitiva/Frames/wiki/Add-Credits)
 
 # Optional
 
