@@ -35,7 +35,7 @@ Collection rows can use compact or full-height footers. Set this via `enable_fil
 
 ## Wallpaper Palette
 
-`show_wallpaper_palete_details` defines whether to show a grid of leading wallpaper colours in the Detais sheet.
+`show_wallpaper_palete_details` defines whether to show a grid of leading wallpaper colours in the Details sheet.
 
 - `true` shows the wallpaper colour palette in Details. ![](https://img.shields.io/badge/-Default-informational)
 - `false` hides the wallpaper colour palette from Details.
