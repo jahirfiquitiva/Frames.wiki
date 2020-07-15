@@ -1,5 +1,7 @@
 ## Set Adaptive Icon
 
+Adaptive icon comprise two layers.
+
 > **New to Adaptive Icons?**  
 > [See the specs](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive.html) to get started.
 
