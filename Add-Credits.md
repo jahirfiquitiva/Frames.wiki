@@ -6,7 +6,7 @@ _/app/src/main/res/about_setup.xml_ houses content for the About page. Five attr
 - `credits_buttons` contains button labels, separated by pipes ( | ).
 - `credits_links` contains button URLs, separated by pipes ( | ).
 
-In arrays, create a string for each credited person. _Frames_ creates About entries from strings of matching position in their parent arrays, and label–URL linking for buttons is controlled by the position of these attributes in their pipe-separated lists. (Once again, values of matching location are connected.)
+In arrays, create a string for each credited person. _Frames_ creates About entries from strings of matching position in their parent arrays, and label–URL linking for buttons is controlled by the position of these attributes in their pipe-separated lists.
 
 ```xml
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
