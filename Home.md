@@ -11,5 +11,5 @@ _Frames_ is a free, user-supported resource. Please help us keep it that way.
 
 ## _DashBud_
 
-You can use [_DashBud_](https://dashbud.dev) to customise and generate some setup files.
+You can use [_DashBud_](https://dashbud.dev) to generate some setup files.
 
