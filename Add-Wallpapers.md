@@ -28,17 +28,17 @@ A parent array houses wallpaper objects, which require two key–value pairs: `n
 
 Wallpaper objects accept nine key–value pairs in total.
 
-| Key                                                                 | Data Type | Definition                | Notes                |
-| ------------------------------------------------------------------- | --------- | ------------------------- | -------------------- |
-| `name`                                                              | String    | Wallpaper Name            |                      |
-| `url`                                                               | String    | Wallpaper Image           | Direct URL           |
-| `author` ![](https://img.shields.io/badge/-Optional-inactive)       | String    | Wallpaper Author          |
-| `thumbnail` ![](https://img.shields.io/badge/-Optional-inactive)    | String    | Thumbnail Image           | Direct URL           |
-| `collections` ![](https://img.shields.io/badge/-Optional-inactive)  | String    | Collections to Include In | Comma-Separated List |
-| `downloadable` ![](https://img.shields.io/badge/-Optional-inactive) | Boolean   | Allows Downloading        |
-| `size` ![](https://img.shields.io/badge/-Optional-inactive)         | Integer   | File Size in Bytes        |
-| `dimensions` ![](https://img.shields.io/badge/-Optional-inactive)   | String    | Image Resolution          |
-| `copyright` ![](https://img.shields.io/badge/-Optional-inactive)    | String    | Licensing Information     |
+| Key                                                                 | Required | Data Type | Definition                | Notes                |
+| ------------------------------------------------------------------- | -------- | --------- | ------------------------- | -------------------- |
+| `name`                                                              | Yes | String    | Wallpaper Name            |                      |
+| `url`                                                               | Yes | String    | Wallpaper Image           | Direct/raw URL           |
+| `author`       | No | String    | Wallpaper Author          |
+| `thumbnail`   | No | String    | Thumbnail Image           | Direct/raw URL           |
+| `collections` | No | String    | Collections to Include In | Comma-Separated List |
+| `downloadable` | No | Boolean   | Allows Downloading        |
+| `size`        | No | Integer   | File Size in Bytes        |
+| `dimensions`   | No | String    | Image Resolution          |
+| `copyright`  | No | String    | Licensing Information     |
 
 ## Connect to App
 
