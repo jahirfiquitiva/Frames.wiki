@@ -5,6 +5,10 @@ const val frames = ""
 
 ## Release Notes
 
+### _Frames_ 3.3.3
+
+- Copy all changes from [this commit](https://github.com/jahirfiquitiva/Frames/commit/8b88a4b702117550e611c227f4e60a89717b877a).
+
 ### _Frames_ 3.3.1
 
 - Copy all changes from [this commit](https://github.com/jahirfiquitiva/Frames/commit/132b7a02ecacc0208dc33c8ee497377616eca79e).
