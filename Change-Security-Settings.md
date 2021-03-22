@@ -35,7 +35,7 @@ override fun checkStores():Boolean = true
 
 ## Set up the License Checker
 
-The license checker disables your app if it’s been pirated. In _Google Play Console_, go to _Development Tools_ → _Services and APIs_. Copy the license key and set it as an argument for `getLicKey`.
+The license checker disables your app if it’s been pirated. In _Google Play Console_, go to _Monetisation Setup_. Copy the license key and set it as an argument for `getLicKey`.
 
 ```kotlin
 override fun getLicKey():String? = "MIIBIjANBgkqhkiGgKglYGYGihLuihUuhhuBlouBkuiuBIyvYV"
