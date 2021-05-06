@@ -7,7 +7,7 @@ const val frames = ""
 
 ### _Frames_ 3.4.2
 
-- Copy all changes from [this comparison](https://github.com/jahirfiquitiva/Frames/compare/119c999759d5fb7ce589a36b8f55edfb149aefc2...ccec13b848fb78b93b06eba404839aecebc9553e)
+- Copy all changes from [this comparison](https://github.com/jahirfiquitiva/Frames/compare/119c999759d5fb7ce589a36b8f55edfb149aefc2...6b4e1294c3cac48f0958304afaaf0c77335e32f4)
 
 ### _Frames_ 3.3.7
 
