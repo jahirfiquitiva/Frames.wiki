@@ -7,19 +7,19 @@ const val frames = ""
 
 ### _Frames_ 3.4.2
 
-- Copy all changes from [this comparison](https://github.com/jahirfiquitiva/Frames/compare/119c999759d5fb7ce589a36b8f55edfb149aefc2...6b4e1294c3cac48f0958304afaaf0c77335e32f4)
+- Copy all changes from [this comparison](https://github.com/jahirfiquitiva/Frames/compare/119c999759d5fb7ce589a36b8f55edfb149aefc2...6b4e1294c3cac48f0958304afaaf0c77335e32f4?diff=split)
 
 ### _Frames_ 3.3.7
 
-- Copy all changes from [this commit](https://github.com/jahirfiquitiva/Frames/commit/f0c552df71c81cbbea61eda53e6b56abec791e09)
+- Copy all changes from [this commit](https://github.com/jahirfiquitiva/Frames/commit/f0c552df71c81cbbea61eda53e6b56abec791e09?diff=split)
 
 ### _Frames_ 3.3.5
 
-- Copy all changes from [this commit](https://github.com/jahirfiquitiva/Frames/commit/2cb3bd741bcbe53a005fcc767b2148f629dc50aa).
+- Copy all changes from [this commit](https://github.com/jahirfiquitiva/Frames/commit/2cb3bd741bcbe53a005fcc767b2148f629dc50aa?diff=split).
 
 ### _Frames_ 3.3.4
 
-- Copy all changes from [this commit](https://github.com/jahirfiquitiva/Frames/commit/bd03d954b8bfa4d364afa72017e50645395d85cb).
+- Copy all changes from [this commit](https://github.com/jahirfiquitiva/Frames/commit/bd03d954b8bfa4d364afa72017e50645395d85cb?diff=split).
 
 ### _Frames_ 3.3.3
 
