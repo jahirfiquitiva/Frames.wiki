@@ -24,6 +24,17 @@ Uncomment the following code by removing the comment marks (`/*`, `*/`, and `//`
   }
   apply plugin: 'com.onesignal.androidsdk.onesignal-gradle-plugin'
   */
+
+  ...
+
+  dependencies {
+      implementation(Libs.frames) {
+          transitive = true
+      }
+      // TODO: Remove comment marks to enable
+      // implementation Libs.oneSignal
+  }
+
   ```
 - _NotificationService.kt_ (in package directory):
 
