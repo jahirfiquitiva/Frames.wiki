@@ -110,4 +110,4 @@ object OneSignal {
 
 ## Set Notification Icon
 
-To set the notification icon, place a vector drawable called _ic_notifications.xml_ in _app/src/main/res/drawable_.
+To set the notification icon, place a vector drawable called _ic_notification.xml_ in _app/src/main/res/drawable_.
