@@ -16,7 +16,9 @@ Uncomment the following code by removing the comment marks (`/*`, `*/`, and `//`
   /*
   buildscript {
       repositories {
-          maven { url 'https://plugins.gradle.org/m2/' }
+          google()
+          mavenCentral()
+          gradlePluginPortal()
       }
       dependencies {
           classpath Plugins.oneSignal
@@ -36,32 +38,62 @@ Uncomment the following code by removing the comment marks (`/*`, `*/`, and `//`
   }
 
   ```
-- _NotificationService.kt_ (in package directory):
+- _NotificationServiceExtension.kt_ (in package directory):
 
   ```kt
-  /* TODO: Remove comment marks to enable
-  import com.onesignal.NotificationExtenderService
-  import com.onesignal.OSNotificationReceivedResult
-  import dev.jahir.frames.extensions.context.preferences
-  class NotificationService : NotificationExtenderService() {
-      override fun onNotificationProcessing(notification: OSNotificationReceivedResult?): Boolean =
-          !preferences.notificationsEnabled
-  }
-  */
+    /* TODO: Remove comment marks to enable
+    import android.content.Context
+    import androidx.core.app.NotificationCompat
+    import com.onesignal.OSNotificationReceivedEvent
+    import com.onesignal.OneSignal.OSRemoteNotificationReceivedHandler
+    import dev.jahir.frames.extensions.context.color
+    import dev.jahir.frames.extensions.context.drawable
+    import dev.jahir.frames.extensions.context.preferences
+
+    class NotificationServiceExtension : OSRemoteNotificationReceivedHandler {
+        override fun remoteNotificationReceived(
+            context: Context,
+            notificationReceivedEvent: OSNotificationReceivedEvent
+        ) {
+            if(!context.preferences.notificationsEnabled) {
+                notificationReceivedEvent.complete(null)
+                return
+            }
+
+            val notification = notificationReceivedEvent.notification
+            val mutableNotification = notification.mutableCopy()
+            mutableNotification.setExtender { builder: NotificationCompat.Builder ->
+                builder.color = context.color(R.color.accent)
+                builder.setSmallIcon(R.drawable.ic_notification)
+            }
+            notificationReceivedEvent.complete(mutableNotification)
+        }
+    }
+    */
   ```
 
 - _MyApplication.kt_ (in package directory):
 
   ```kt
   // import com.onesignal.OneSignal
+  // import com.onesignal.OSNotificationReceivedEvent
+  // import dev.jahir.frames.extensions.context.preferences
   ```
 
   ```kt
   /*
-  OneSignal.startInit(this)
-      .inFocusDisplaying(OneSignal.OSInFocusDisplayOption.Notification)
-      .unsubscribeWhenNotificationsAreDisabled(true)
-      .init()
+  OneSignal.initWithContext(this);
+  OneSignal.setAppId(BuildConfig.ONESIGNAL_APP_ID);
+  OneSignal.setNotificationWillShowInForegroundHandler { notificationReceivedEvent: OSNotificationReceivedEvent ->
+      notificationReceivedEvent.complete(
+          if (preferences.notificationsEnabled)
+              notificationReceivedEvent.notification
+          else null
+      )
+  }
+  OneSignal.unsubscribeWhenNotificationsAreDisabled(true)
+  OneSignal.pauseInAppMessages(true)
+  OneSignal.setLocationShared(false)
   */
   ```
 
