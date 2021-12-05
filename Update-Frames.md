@@ -8,7 +8,8 @@ const val frames = ""
 
 ### _Frames_ 3.4.6
 
-- Copy all changes from [this commit](https://github.com/jahirfiquitiva/Frames/commit/63c313ed851b4fc6fef869ed3aa2b91da78f1153) You can ignore the changes in the `.idea` folder
+- Copy all changes from [this commit](https://github.com/jahirfiquitiva/Frames/commit/63c313ed851b4fc6fef869ed3aa2b91da78f1153)
+- You can ignore the changes in the `.idea` folder
 
 ### _Frames_ 3.4.5
 
