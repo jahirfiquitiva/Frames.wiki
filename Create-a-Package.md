@@ -21,3 +21,6 @@ Edit `package` in _/app/src/main/AndroidManifest.xml_ to connect the newly creat
 ```xml
 package="dev.jahir.frames.app">
 ```
+
+> **Note**  
+> In case of issues, select _File_ → _Invalidate Caches_, check _Clear file system cache and local history_, and click _Invalidate and Restart_.
