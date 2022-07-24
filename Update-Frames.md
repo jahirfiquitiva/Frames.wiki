@@ -7,7 +7,7 @@ const val frames = ""
 
 ### _Frames_ 3.4.9
 
-- Copy all changes from [these commits](https://github.com/jahirfiquitiva/Frames/compare/95e85a4f0d08ee398b8dd536fefa70169a0faf60...16330ea735e87ea8dde9ca83f9837872a590d3d1).
+- Copy all changes from [these commits](https://github.com/jahirfiquitiva/Frames/compare/95e85a4f0d08ee398b8dd536fefa70169a0faf60...16330ea735e87ea8dde9ca83f9837872a590d3d1). You can ignore the changes to `build.yml`.
 
 ### _Frames_ 3.4.8
 
