@@ -5,9 +5,16 @@ const val frames = ""
 
 ## Release Notes
 
-### _Frames_ 3.4.9
+### _Frames_ 3.5.0
 
-- Copy all changes from [these commits](https://github.com/jahirfiquitiva/Frames/compare/95e85a4f0d08ee398b8dd536fefa70169a0faf60...16330ea735e87ea8dde9ca83f9837872a590d3d1). You can ignore the changes to `build.yml`.
+- Copy all changes from [these commits](https://github.com/jahirfiquitiva/Frames/compare/95e85a4f0d08ee398b8dd536fefa70169a0faf60...2d64289f1dff3116afd44bb402923075b35399ee). You can ignore the changes to `build.yml` and `MyApp.kt`.
+
+### _Frames 3.4.9_
+
+We found an error in this release and therefore removed it.
+
+* If youʼre updating from version 3.4.8 or older, skip version 3.4.9 entirely and see above for how to update to version 3.5.0.
+* If you updated to version 3.4.9 while it was available, see above for how to update to version 3.5.0, but keep in mind that youʼve already applied most of the changes required. Youʼll only have to change `Versions.kt`.
 
 ### _Frames_ 3.4.8
 
