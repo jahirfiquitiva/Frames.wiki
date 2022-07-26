@@ -1,4 +1,5 @@
-In _buildSrc/src/main/java/Versions.kt_, replace the content of `frames` with ![](https://img.shields.io/github/v/release/jahirfiquitiva/Frames?label=%20), skipping the _v_. Find release notes for versions requiring additional changes below.
+In _buildSrc/src/main/java/Versions.kt_, replace the content of `frames` with ![](https://img.shields.io/github/v/release/jahirfiquitiva/Frames?label=%20), skipping the _v_. Next, apply the changes listed below. Remember not to skip any versions. For example, if youʼd like to update from version 3.4.3 to version 3.4.5, make the changes required for version 3.4.4, and then make those required for version 3.4.5.
+
 ```kt
 const val frames = ""
 ```
