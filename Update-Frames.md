@@ -4,7 +4,7 @@ Frames is regularly updated with new features and improvements. See the `frames`
 const val frames = "..."
 ```
 
-Compare it to the latest version: ![](https://img.shields.io/github/v/release/jahirfiquitiva/Frames?label=%20). To update Frames, follow the steps listed in the section below. Remember not to skip versions. That is, if updating from 3.4.4 to 3.4.6, first update to 3.4.5, then to 3.4.6.
+Compare it to the latest version: ![](https://img.shields.io/github/v/release/jahirfiquitiva/Frames?label=%20). To update Frames, follow the steps listed in the section below. If a specific version is not present in the section below, all you have to do is change the value of the `frames` constant in `buildSrc/src/main/java/Versions.kt`. Remember not to skip versions. That is, if updating from 3.4.4 to 3.4.6, first update to 3.4.5, then to 3.4.6.
 
 Keep in mind that when copying changes from a commit or set of commits linked in the section below, you can skip any edits made to `MyApp.kt` and `build.yml`.
 
