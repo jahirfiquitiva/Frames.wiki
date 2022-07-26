@@ -1,0 +1,1 @@
+Copyright 2022 by Jahir Fiquitiva. This work is licensed under the [CreativeCommons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/legalcode).
