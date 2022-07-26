@@ -1,1 +1,0 @@
-This work by [Patryk Michalik](https://patrykmichalik.com) is licensed under CC BY-NC-SA 4.0. [View a copy of the license](https://creativecommons.org/licenses/by-nc-sa/4.0).
