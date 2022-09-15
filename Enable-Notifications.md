@@ -3,6 +3,9 @@ You can send your users notifications via [_OneSignal_](https://onesignal.com/) 
 > **Note**  
 > Do not sync, clean, or rebuild your project while setting up notifications in code.
 
+> **Note**  
+> OneSignal collects some data, and this should be reflected in the “Data safety” section of your app’s Play Store listing. In the Play Console, declare that your app collects data of the “Device or other IDs” type. See [the OneSignal documentation](https://documentation.onesignal.com/docs/google-play-data-safety-requirements#type-purchase-history) and [the Play Console documentation](https://support.google.com/googleplay/android-developer/answer/10787469) for more information.
+
 ## Configure Platforms
 
 Follow [this tutorial](https://documentation.onesignal.com/docs/generate-a-google-server-api-key) to create a _Firebase_ Project and set up _OneSignal_. Note down the _Firebase_ Sender ID and _OneSignal_ App ID.
