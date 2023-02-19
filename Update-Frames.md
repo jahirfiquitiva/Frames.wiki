@@ -10,12 +10,13 @@ Keep in mind that when copying changes from a commit or set of commits linked in
 
 ## How to Update
 
+### Frames 3.5.1
+
 Copy all the changes from [these commits](https://github.com/jahirfiquitiva/Frames/commit/089977b9c985c4415ae93bf18217b990d60ee9b3).
 
 And make sure to update the Gradle configuration in Android Studio like this:
 
 <img width="512" src="https://user-images.githubusercontent.com/10360816/219970595-19f72a5d-8b5f-4c98-b7f6-502be994ca18.png" />
-
 
 ### Frames 3.5.0
 
