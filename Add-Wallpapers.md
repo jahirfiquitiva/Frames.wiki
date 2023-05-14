@@ -40,6 +40,18 @@ Wallpaper objects accept nine key–value pairs in total.
 | `dimensions`   | No | String    | Image Resolution          |
 | `copyright`  | No | String    | Licensing Information     |
 
+### Wallpapers images from Assets
+
+If you would like to store your wallpapers in your app instead of the cloud, you can do so by putting your files in the `app/src/main/assets` folder, and setting the url to the following format: `file:///android_asset/{file}` ... where `{file}` would be the path to the file under the assets folder.
+
+Example:
+| File | URL (in JSON file) |
+| ------- | ------- |
+| `app/src/main/assets/wallpaper.jpg` | `file:///android_asset/wallpaper.jpg` |
+| `app/src/main/assets/folder/0.jpg` | `file:///android_asset/folder/0.jpg` |
+  
+> Avoid using spaces or special characters for the files names.
+
 ## Connect to App
 
 Upload your JSON file online and obtain a direct URL to it. Overwrite the value of `json_url` in _/app/src/main/res/values/dashboard_setup.xml_.
