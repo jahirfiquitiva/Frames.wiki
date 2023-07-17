@@ -10,6 +10,10 @@ Keep in mind that when copying changes from a commit or set of commits linked in
 
 ## How to Update
 
+### Frames 3.5.6
+
+Copy all the changes from [this commit](https://github.com/jahirfiquitiva/Frames/commit/dee286a4d788ac8100f013522dcc931bfb512b3a)
+
 ### Frames 3.5.5
 
 Copy all the changes from [this commit](https://github.com/jahirfiquitiva/Frames/commit/a3231afe975466f9f2cdadef2200d6b911cf702a).
