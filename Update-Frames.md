@@ -12,7 +12,7 @@ Then look for these lines:
 const val frames = "x.x.x"
 ```
 
-Update the version code with the latest, which currently is:  ![](https://img.shields.io/github/v/release/jahirfiquitiva/Frames?label=%20)
+Update the version code with the latest, which currently is:  ![](https://img.shields.io/github/v/release/jahirfiquitiva/Frames?label=%20)  (ignore the `v` character)
 
 #### Next
 
