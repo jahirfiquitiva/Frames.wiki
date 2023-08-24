@@ -1,14 +1,51 @@
-Frames is regularly updated with new features and improvements. See the `frames` constant in `buildSrc/src/main/java/Versions.kt` to check what Frames version youʼre using.
 
-```kt
-const val frames = "..."
+Updating is usually easy, but some times, it requires a few extra steps. 
+
+#### First
+
+Upgrade the Frames library version.
+
+To do it, go to the `buildSrc/src/main/java/Versions.kt` file.
+
+Then look for these lines:
+```kotlin
+const val frames = "x.x.x"
 ```
 
-Compare it to the latest version: ![](https://img.shields.io/github/v/release/jahirfiquitiva/Frames?label=%20). To update Frames, follow the steps listed in the section below. If a specific version is not present in the section below, all you have to do is change the value of the `frames` constant in `buildSrc/src/main/java/Versions.kt`. Remember not to skip versions. That is, if updating from 3.4.4 to 3.4.6, first update to 3.4.5, then to 3.4.6.
+Update the version code with the latest, which currently is:  ![](https://img.shields.io/github/v/release/jahirfiquitiva/Frames?label=%20)
 
-Keep in mind that when copying changes from a commit or set of commits linked in the section below, you can skip any edits made to `MyApp.kt` and `build.yml`.
+#### Next
 
-## How to Update
+The following steps are to apply some more specific or complex changes that are required every now and then to keep the apps completely up to date.
+
+This might be a bit overwhelming at first, but once you get used to it, it will become easier.
+
+The first thing you need to do, is check what version of Frames are you currently using and which one is the latest.
+
+Let's say you are currently at version `2.3.0` and the latest is `2.3.7`.
+
+You **must** go version by version like: `2.3.1`, then `2.3.2`, then `2.3.3`, and so forth, until you get to `2.3.7`.
+
+If you don't see a version listed below, for example `2.3.1`, then it means no additional changes are required for that specific version, and you can move on with the next one, which would be `2.3.2`. 
+
+Check below for the [additional required changes](https://github.com/jahirfiquitiva/Frames/wiki/How-to-update#additional-required-changes). They usually have a link to a commit or a comparison, that looks like the following:
+
+<img src="https://github.com/jahirfiquitiva/Blueprint/assets/10360816/f4045830-7545-4089-9dd8-056cdb07275c" width="720" />
+<br/><br/>
+
+Some things to note:
+- Red means code that was removed.
+- Green means code that was added.
+- Always, the whole line will be highlighted, but it doesn't mean the whole line was removed/added. And you might find small parts of the code in a line being highlighted with a darker color.
+
+
+If you still need help, you can always join the [discord server](https://discordapp.com/invite/78h7xgj) and ask any questions you have or ask for help.
+
+
+------
+
+### Additional required changes:
+Whenever a new release is available **and** it requires extra changes for your setup, this is the section where they will be mentioned.
 
 ### Frames 3.5.7
 
