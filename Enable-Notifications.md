@@ -100,6 +100,8 @@ Uncomment the following code by removing the comment marks (`/*`, `*/`, and `//`
   */
   ```
 
+In file `app/src/main/AndroidManifest.xml` and remove the comment marks at lines `97`, `98` and `100`.
+
 ## Link APIs
 
 In _buildSrc/src/main/java/OneSignal.kt_, replace the value of `appId` with your _OneSignal_ App ID, and the value of `googleProjectNumber` with your _Firebase_ Sender ID. Clean and rebuild the project.
