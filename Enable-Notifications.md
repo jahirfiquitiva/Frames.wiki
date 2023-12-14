@@ -100,7 +100,7 @@ Uncomment the following code by removing the comment marks (`/*`, `*/`, and `//`
   */
   ```
 
-In file `app/src/main/AndroidManifest.xml` and remove the comment marks at lines `97`, `98` and `100`.
+In file `app/src/main/AndroidManifest.xml` and remove the comment marks at lines `97`, `98` and `101`.
 
 ## Link APIs
 
