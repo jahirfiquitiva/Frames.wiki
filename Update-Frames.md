@@ -47,6 +47,10 @@ If you still need help, you can always join the [discord server](https://discord
 ### Additional required changes:
 Whenever a new release is available **and** it requires extra changes for your setup, this is the section where they will be mentioned.
 
+### Frames 3.6.0
+
+Copy all the changes from [this commit](https://github.com/jahirfiquitiva/Frames/commit/4352945a227b7b953ff2bf7708ccc6ff8b6da819)
+
 ### Frames 3.5.8
 
 Copy all the changes from [this commit](https://github.com/jahirfiquitiva/Frames/commit/f40e84ecb8fba28a4e53f05644a445fedd269bd0)
