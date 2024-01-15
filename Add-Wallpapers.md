@@ -54,7 +54,7 @@ Example:
 
 ## Connect to App
 
-Upload your JSON file online and obtain a direct URL to it. Overwrite the value of `json_url` in _/app/src/main/res/values/dashboard_setup.xml_.
+Upload your JSON file online and obtain a direct URL to it. Overwrite the value of `json_url` in _/app/src/main/res/values/frames_setup.xml_.
 
 ```xml
 <string name="json_url">https://jahir.dev/frames/frames.json</string>
