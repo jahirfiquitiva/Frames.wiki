@@ -59,3 +59,11 @@ Upload your JSON file online and obtain a direct URL to it. Overwrite the value 
 ```xml
 <string name="json_url">https://jahir.dev/frames/frames.json</string>
 ```
+
+If you would like your app to work without requiring internet, you can also store the json file in the assets folder, similar to images.
+
+Simply update the `json_url` to `file:///android_asset/{file}.json`
+
+```xml
+<string name="json_url">file:///android_asset/wallpapers.json</string>
+```
