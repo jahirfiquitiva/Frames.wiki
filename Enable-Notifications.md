@@ -1,118 +1,113 @@
-You can send your users notifications via [_OneSignal_](https://onesignal.com/) and [_Firebase_](https://firebase.google.com/).
+You can send notifications to your users, for example when you add new wallpapers. Frames uses [OneSignal](https://onesignal.com/) for this, together with [Firebase](https://firebase.google.com/).
 
-> **Note**  
-> Do not sync, clean, or rebuild your project while setting up notifications in code.
+This is completely optional. If you don't need notifications, skip this page.
 
-> **Note**  
-> OneSignal collects some data, and this should be reflected in the “Data safety” section of your app’s Play Store listing. In the Play Console, declare that your app collects data of the “Device or other IDs” type. See [the OneSignal documentation](https://documentation.onesignal.com/docs/google-play-data-safety-requirements) and [the Play Console documentation](https://support.google.com/googleplay/android-developer/answer/10787469) for more information.
+> **Note**
+> OneSignal collects some data, and you have to declare it in the "Data safety" section of your Play Store listing: your app collects "Device or other IDs". See the [OneSignal documentation](https://documentation.onesignal.com/docs/google-play-data-safety-requirements) and the [Play Console documentation](https://support.google.com/googleplay/android-developer/answer/10787469).
 
-## Configure Platforms
+## Before you start
 
-Follow [this tutorial](https://documentation.onesignal.com/docs/generate-a-google-server-api-key) to create a _Firebase_ Project and set up _OneSignal_. Note down the _Firebase_ Sender ID and _OneSignal_ App ID.
+Make sure your package name is set up: see [Set Package Name](Set-Package-Name). Notifications rely on it.
 
-## Uncomment Code
+## Step 1: Set up OneSignal and Firebase
 
-Uncomment the following code by removing the comment marks (`/*`, `*/`, and `//`).
+Follow [OneSignal's guide](https://documentation.onesignal.com/docs/generate-a-google-server-api-key) to create a Firebase project and a OneSignal app. Write down two values:
 
-- _app/build.gradle_:
-  ```gradle
-  /*
-  buildscript {
-      repositories {
-          google()
-          mavenCentral()
-          gradlePluginPortal()
-      }
-      dependencies {
-          classpath Plugins.oneSignal
-      }
-  }
-  apply plugin: 'com.onesignal.androidsdk.onesignal-gradle-plugin'
-  */
+- Your **OneSignal App ID**
+- Your **Firebase Sender ID** (also called project number)
 
-  ...
+## Step 2: Add your keys
 
-  dependencies {
-      implementation(Libs.frames) {
-          transitive = true
-      }
-      // TODO: Remove comment marks to enable
-      // implementation Libs.oneSignal
-  }
+Open `buildSrc/src/main/java/OneSignal.kt` and replace both values with yours:
 
-  ```
-- _NotificationServiceExtension.kt_ (in package directory):
-
-  ```kt
-    /* TODO: Remove comment marks to enable
-    import android.content.Context
-    import androidx.core.app.NotificationCompat
-    import com.onesignal.OSNotificationReceivedEvent
-    import com.onesignal.OneSignal.OSRemoteNotificationReceivedHandler
-    import dev.jahir.frames.extensions.context.color
-    import dev.jahir.frames.extensions.context.drawable
-    import dev.jahir.frames.extensions.context.preferences
-
-    class NotificationServiceExtension : OSRemoteNotificationReceivedHandler {
-        override fun remoteNotificationReceived(
-            context: Context,
-            notificationReceivedEvent: OSNotificationReceivedEvent
-        ) {
-            if(!context.preferences.notificationsEnabled) {
-                notificationReceivedEvent.complete(null)
-                return
-            }
-
-            val notification = notificationReceivedEvent.notification
-            val mutableNotification = notification.mutableCopy()
-            mutableNotification.setExtender { builder: NotificationCompat.Builder ->
-                builder.color = context.color(R.color.accent)
-                builder.setSmallIcon(R.drawable.ic_notification)
-            }
-            notificationReceivedEvent.complete(mutableNotification)
-        }
-    }
-    */
-  ```
-
-- _MyApplication.kt_ (in package directory):
-
-  ```kt
-  // import com.onesignal.OneSignal
-  // import com.onesignal.OSNotificationReceivedEvent
-  // import dev.jahir.frames.extensions.context.preferences
-  ```
-
-  ```kt
-  /*
-  OneSignal.initWithContext(this);
-  OneSignal.setAppId(BuildConfig.ONESIGNAL_APP_ID);
-  OneSignal.setNotificationWillShowInForegroundHandler { notificationReceivedEvent: OSNotificationReceivedEvent ->
-      notificationReceivedEvent.complete(
-          if (preferences.notificationsEnabled)
-              notificationReceivedEvent.notification
-          else null
-      )
-  }
-  OneSignal.unsubscribeWhenNotificationsAreDisabled(true)
-  OneSignal.pauseInAppMessages(true)
-  OneSignal.setLocationShared(false)
-  */
-  ```
-
-In file `app/src/main/AndroidManifest.xml` and remove the comment marks at lines `97`, `98` and `101`.
-
-## Link APIs
-
-In _buildSrc/src/main/java/OneSignal.kt_, replace the value of `appId` with your _OneSignal_ App ID, and the value of `googleProjectNumber` with your _Firebase_ Sender ID. Clean and rebuild the project.
-
-```kt
+```kotlin
 object OneSignal {
-    const val appId = "965921b5-91a2-45b8-a960-a9f28948a781"
-    const val googleProjectNumber = "191533712411"
+    const val appId = "your-onesignal-app-id"
+    const val googleProjectNumber = "your-firebase-sender-id"
 }
 ```
 
-## Set Notification Icon
+## Step 3: Turn on the code
 
-To set the notification icon, place a vector drawable called _ic_notification.xml_ in _app/src/main/res/drawable_.
+The notifications code is already in your project, but it's turned off with comment marks. You'll remove them in four files.
+
+Comment marks look like this:
+
+- `//` at the start of a line turns off that one line.
+- `/*` and `*/` turn off everything between them.
+
+Each place you need to change is marked with a `TODO: Remove comment marks to enable` comment. To find them all, open **Edit → Find → Find in Files** and search for `Remove comment marks to enable`.
+
+### `app/build.gradle`
+
+Remove the `//` before `implementation`:
+
+```gradle
+dependencies {
+    implementation(Libs.frames) {
+        transitive = true
+    }
+    // TODO: Remove comment marks to enable
+    implementation Libs.oneSignal
+}
+```
+
+### `MyApplication.kt` (in your package folder)
+
+Remove the `//` from the three `import` lines, and the `/*` and `*/` around the OneSignal code inside `onCreate`. It should end up like this:
+
+```kotlin
+import com.onesignal.OneSignal
+import com.onesignal.OSNotificationReceivedEvent
+import dev.jahir.frames.extensions.context.preferences
+
+class MyApplication : FramesApplication(BuildConfig.ONESIGNAL_APP_ID) {
+    override fun onCreate() {
+        super.onCreate()
+        OneSignal.initWithContext(this);
+        OneSignal.setAppId(BuildConfig.ONESIGNAL_APP_ID);
+        // ...the rest of the OneSignal code
+    }
+}
+```
+
+### `NotificationServiceExtension.kt` (in your package folder)
+
+Remove the `/*` near the top and the `*/` at the end of the file.
+
+Then check the line that imports `R`. It must use **your** package name:
+
+```kotlin
+import com.yourname.yourapp.R
+```
+
+### `app/src/main/AndroidManifest.xml`
+
+Near the end of the file, remove the `<!--` line and the `-->` line around the OneSignal `meta-data`:
+
+```xml
+<!-- OneSignal Notifications Service -->
+<meta-data android:name="com.onesignal.NotificationServiceExtension"
+    android:value="${applicationId}.NotificationServiceExtension" />
+```
+
+## Step 4: Sync, build and test
+
+1. Click **File → Sync Project with Gradle Files**.
+2. Run the app on your phone or emulator and allow notifications when it asks.
+3. In your OneSignal dashboard, send a test notification. It should show up on your device. 🔔
+
+## Notification icon
+
+The small icon in the status bar comes from `app/src/main/res/drawable/ic_notification.xml`. To use your own, replace that file with a vector drawable with the same name. Android shows it as a white silhouette, so use a simple shape.
+
+## Common problems
+
+**"Unresolved reference: R" in `NotificationServiceExtension.kt`**
+The `import ... .R` line still points to another package. Change it to your package name, as in step 3.
+
+**"Unresolved reference: OneSignal"**
+`implementation Libs.oneSignal` in `app/build.gradle` is still commented out, or you didn't sync after removing the `//`.
+
+**The test notification never arrives**
+Check that the App ID in `OneSignal.kt` matches the one in your OneSignal dashboard, that you allowed notifications on the device, and that notifications are turned on in the app's settings.

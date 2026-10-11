@@ -1,4 +1,3 @@
-_`/app/src/main/res/values/colors.xml`_ defines interface colours.
+This page moved. 📦
 
-> **Note**  
-> `accent` and `onAccent` are used as [Secondary and On Secondary](https://material.io/design/color/the-color-system.html#color-theme-creation).
+You can now find it in [Set App Colors](Set-App-Colors).

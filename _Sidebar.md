@@ -1,25 +1,33 @@
-# Setup
+### [Home](Home)
 
-1. [Get Started](https://github.com/jahirfiquitiva/Frames/wiki/Get-Started)
-1. [Create a Package](https://github.com/jahirfiquitiva/Frames/wiki/Create-a-Package)
-1. [Set Basic Values](https://github.com/jahirfiquitiva/Frames/wiki/Set-Basic-Values)
-1. [Set App Name](https://github.com/jahirfiquitiva/Frames/wiki/Set-App-Name)
-1. [Set App Icon](https://github.com/jahirfiquitiva/Frames/wiki/Set-App-Icon)
-1. [Set Launch Screen Image](https://github.com/jahirfiquitiva/Frames/wiki/Set-Launch-Screen-Image)
-1. [Set App Colours](https://github.com/jahirfiquitiva/Frames/wiki/Set-App-Colours)
-1. [Change Security Settings](https://github.com/jahirfiquitiva/Frames/wiki/Change-Security-Settings)
-1. [Change General Settings](https://github.com/jahirfiquitiva/Frames/wiki/Change-General-Settings)
-1. [Change Wallpaper Settings](https://github.com/jahirfiquitiva/Frames/wiki/Change-Wallpaper-Settings)
-1. [Add Wallpapers](https://github.com/jahirfiquitiva/Frames/wiki/Add-Wallpapers)
-1. [Add Credits](https://github.com/jahirfiquitiva/Frames/wiki/Add-Credits)
+### Start here
+1. [Get Started](Get-Started)
+2. [Edit XML Files](Edit-XML-Files)
+3. [Set Package Name](Set-Package-Name)
 
-# Optional
+### Basic setup
+1. [Set App Version](Set-App-Version)
+2. [Set App Name](Set-App-Name)
+3. [Set App Icon](Set-App-Icon)
+4. [Set Launch Screen Image](Set-Launch-Screen-Image)
+5. [Set App Colors](Set-App-Colors)
+6. [Change General Settings](Change-General-Settings)
+7. [Change Security Settings](Change-Security-Settings)
+8. [Add Credits](Add-Credits)
 
-- [Enable Notifications](https://github.com/jahirfiquitiva/Frames/wiki/Enable-Notifications)
-- [Use Donations](https://github.com/jahirfiquitiva/Frames/wiki/Use-Donations)
-- [Customise Styles](https://github.com/jahirfiquitiva/Frames/wiki/Customise-Styles)
+### Wallpapers
+- [Add Wallpapers](Add-Wallpapers)
+- [Change Frames Settings](Change-Frames-Settings)
 
-# Maintenance
+### Optional
+- [Enable Notifications](Enable-Notifications)
+- [Use Donations](Use-Donations)
+- [Customize Styles](Customize-Styles)
 
-- [Set Changelog](https://github.com/jahirfiquitiva/Frames/wiki/Set-Changelog)
-- [Update _Frames_](https://github.com/jahirfiquitiva/Frames/wiki/Update-Frames)
+### Maintenance
+- [Set Changelog](Set-Changelog)
+- [Update Frames](Update-Frames)
+
+### Help
+- [Discord server](https://discord.gg/78h7xgj)
+- [DashBud](https://dashbud.dev/)

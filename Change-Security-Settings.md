@@ -1,56 +1,52 @@
-_MainActivity.kt_ (in package directory) contains security settings.
-
-## _Amazon AppStore_
-
-You can allow installs from _Amazon AppStore_ via `amazonInstallsEnabled`.
-
-- `true` allows installs from _Amazon AppStore_.
-- `false` disables the app if it has been obtained from _Amazon AppStore_. ![](https://img.shields.io/badge/-Default-informational)
+Security settings protect your app from piracy. They live in `MainActivity.kt`, inside your package folder (`app/src/main/kotlin/com/yourname/yourapp/`).
 
 ```kotlin
-override fun amazonInstallsEnabled():Boolean = true | false
-```
+override val billingEnabled = true
 
-## _Lucky Patcher_
+override fun amazonInstallsEnabled(): Boolean = false
+override fun checkLPF(): Boolean = true
+override fun checkStores(): Boolean = true
 
-`checkLPF` defines whether to disable the app on devices with _Lucky Patcher_ installed.
+override fun getLicKey(): String? = "MIIBIjANBgkqhkiGgKglYGYGihLuihUuhhuBlouBkuiu"
 
-- `true` disables your app if _Lucky Patcher_ is detected. ![](https://img.shields.io/badge/-Default-informational)
-- `false` ignores _Lucky Patcher_.
-
-```kotlin
-override fun checkLPF():Boolean = true | false
-```
-
-## Third-Party Stores
-
-`checkStores` can disable your app on devices with third-party stores installed.
-
-- `true` disables your app if third-party stores are detected. ![](https://img.shields.io/badge/-Default-informational)
-- `false` ignores third-party stores.
-
-```kotlin
-override fun checkStores():Boolean = true
-```
-
-## Set up the License Checker
-
-The license checker disables your app if it’s been pirated. In _Google Play Console_, go to _Monetisation Setup_. Copy the license key and set it as an argument for `getLicKey`.
-
-```kotlin
-override fun getLicKey():String? = "MIIBIjANBgkqhkiGgKglYGYGihLuihUuhhuBlouBkuiuBIyvYV"
-```
-
-## Customise or Turn Off the License Checker
-
-By default, the license checker is only turned on for _release_ builds. You can customise this behaviour by editing the `return` statement of `getLicenseChecker`. Common configurations include:
-
-- `return null` to disable the license checker.
-- `return super.getLicenseChecker()` to enable the license checker in all builds.
-
-```kotlin
-override fun getLicenseChecker():PiracyChecker? {
-    destroyChecker() ...
+override fun getLicenseChecker(): PiracyChecker? {
+    destroyChecker() // Important
     return if (BuildConfig.DEBUG) null else super.getLicenseChecker()
 }
 ```
+
+## Settings
+
+| Setting | When `true` | Default |
+| --- | --- | --- |
+| `billingEnabled` | Turns on in-app purchases. See [Use Donations](Use-Donations) | `true` |
+| `amazonInstallsEnabled` | Allows installs from the Amazon Appstore. Turn it on if you publish there | `false` |
+| `checkLPF` | Blocks the app if Lucky Patcher (a popular piracy tool) is installed | `true` |
+| `checkStores` | Blocks the app if a third-party store known for pirated apps is installed, like Aptoide | `true` |
+
+## License key
+
+The license checker blocks your app if it wasn't installed from Google Play. It needs your app's license key, and so do donations. The key in the sample isn't valid, so replace it:
+
+1. Create your app in the [Google Play Console](https://play.google.com/console).
+2. Go to **Monetize with Play → Monetization setup** and copy the **Licensing** key.
+3. Paste it in `getLicKey`, keeping the quotes:
+
+   ```kotlin
+   override fun getLicKey(): String? = "your-license-key"
+   ```
+
+## Turn the license checker on or off
+
+By default, the license checker only runs in release builds, so you can test debug builds without it. The last line of `getLicenseChecker` decides when it runs:
+
+| You want the checker... | Last line |
+| --- | --- |
+| Only in release builds (default) | `return if (BuildConfig.DEBUG) null else super.getLicenseChecker()` |
+| Never | `return null` |
+| Always, also in debug builds | `return super.getLicenseChecker()` |
+
+Keep `destroyChecker()` as the first line of `getLicenseChecker`.
+
+> **Note**
+> If you see "Unresolved reference: BuildConfig" in this file, your package name isn't set up correctly. See [Set Package Name](Set-Package-Name#common-problems).

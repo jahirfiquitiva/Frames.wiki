@@ -1,3 +1,3 @@
-Please check out the new more detailed and organized [how to update page](https://github.com/jahirfiquitiva/Frames/wiki/Update-Frames):
+This page moved. 📦
 
-https://github.com/jahirfiquitiva/Frames/wiki/Update-Frames
+You can now find it in [Update Frames](Update-Frames).

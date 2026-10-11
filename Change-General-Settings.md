@@ -1,54 +1,41 @@
-_app/src/main/res/values/dashboard_setup.xml_ contains general settings.
+General settings live in `app/src/main/res/values/dashboard_setup.xml`. The defaults work fine, so only change what you want to.
 
-## Top App Bar Image
+## Settings
 
-You can replace the Top App Bar title with an image. Create a drawable in _app/src/main/drawable_ and enter its name (no file extension) inside `toolbar_logo`.
+| Setting | What it does | Default |
+| --- | --- | --- |
+| `toolbar_logo` | Shows an image instead of the app name in the top bar. See [Toolbar logo](#toolbar-logo) | Empty (shows the app name) |
+| `notifications_enabled_by_default` | Whether notifications start turned on. Only matters if you [enable notifications](Enable-Notifications) | `true` |
+| `animations_enabled_by_default` | Whether interface animations start turned on | `true` |
+| `privacy_policy_link` | Link to your privacy policy, shown in the app's settings | Empty |
+| `terms_conditions_link` | Link to your terms and conditions, shown in the app's settings | Empty |
+| `show_versions_in_settings` | Shows your app's version and the Frames version in the app's settings | `true` |
+| `default_theme` | The theme for new installs: `0` light, `1` dark, `2` follow the system | `2` |
+| `amoled_theme_enabled_by_default` | Uses pitch black instead of dark gray backgrounds in the dark theme | `false` |
+| `material_you_enabled_by_default` | Uses colors from the user's wallpaper on Android 12 and newer. See [Set App Colors](Set-App-Colors#material-you) | `true` |
+| `donation_items` | Your donation products. See [Use Donations](Use-Donations) | Empty |
 
-```xml
-<string name="toolbar_logo"></string>
-```
+Users can change most of these later in the app's settings. These values only decide how the app starts.
 
-## Interface Animations
+> **Tip**
+> Google Play asks for a privacy policy for many apps. If you don't have one yet, a [privacy policy generator](https://app-privacy-policy-generator.firebaseapp.com/) can help you get started.
 
-`animations_enabled_by_default` controls if UI animations are turned on by default.
+## Toolbar logo
 
-- `true` enables animations by default. ![](https://img.shields.io/badge/-Default-informational)
-- `false` requires opt-in via Settings.
+1. Add your logo to `app/src/main/res/drawable`, for example `my_logo.png` or `my_logo.xml`.
+2. Set its name, without the file extension:
 
-```xml
-<bool name="animations_enabled_by_default">true | false</bool>
-```
+   ```xml
+   <string name="toolbar_logo">my_logo</string>
+   ```
+3. Open `app/src/main/res/raw/keep.xml` and add your logo to it:
 
-## Version Info in Settings
+   ```xml
+   <resources xmlns:tools="http://schemas.android.com/tools"
+       tools:keep="@drawable/my_logo" />
+   ```
 
-`show_versions_in_settings` shows or hides version info from Settings.
+> **Why `keep.xml`?**
+> When you build a release, Android removes the images it thinks the app doesn't use. Frames looks up your logo by its name, so Android can't tell it's being used and removes it. Adding it to `keep.xml` prevents that. Without it, the logo shows in debug builds but disappears in the version you publish.
 
-- `true` shows dashboard and app versions in Settings. ![](https://img.shields.io/badge/-Default-informational)
-- `false` hides version information from Settings.
-
-```xml
-<bool name="show_versions_in_settings">true | false</bool>
-```
-
-## Default Appearance
-
-You can set a default appearance for new installations via `default_theme`.
-
-- `0` sets light appearance as default.
-- `1` sets dark appearance as default. ![](https://img.shields.io/badge/-Default-informational)
-- `2` mirrors system appearance.
-
-```xml
-<integer name="default_theme">1 | 2 | 3</integer>
-```
-
-## Dark Mode Variant
-
-`amoled_theme_enabled_by_default` defines whether to use pitch black by default.
-
-- `true` uses pitch black backgrounds.
-- `false` uses dark grey backgrounds. ![](https://img.shields.io/badge/-Default-informational)
-
-```xml
-<bool name="amoled_theme_enabled_by_default">true | false</bool>
-```
+The logo only shows in the main section of the app.

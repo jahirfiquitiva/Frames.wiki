@@ -1,10 +1,20 @@
-_res/values/changelog.xml_ houses content for the changelog. `version` tags create headings and `item` tags are converted to bullet points. Empty tags are ignored.
+The changelog tells your users what's new in each version. You write it in `app/src/main/res/xml/changelog.xml`:
 
 ```xml
-<version title="Version 1.1"/>
-<item text="Bug fixes and minor improvements."/>
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <version title="v1.1.0" />
+    <item text="Added 20 new wallpapers" />
+    <item text="Bug fixes" />
 
-<version title="Version 1.0"/>
-<item text="Interface updates."/>
-<item text="Bug fixes and minor improvements."/>
+    <version title="v1.0.0" />
+    <item text="First release" />
+</resources>
 ```
+
+- Each `version` starts a new section with that title.
+- Each `item` after it becomes a bullet point in that section.
+- Versions show in the order you write them, so put the newest one first.
+- Empty items (`text=""`) are ignored.
+
+Update it every time you publish a new version. 📝
